@@ -11,6 +11,7 @@ A vertical lesson reel in the house long-video style, voiced with Yinka's cloned
 - **Every weekday, Monday to Friday**, at 22:15 London, after the nightly data post (Yinka, 28 Nov, after upgrading vidIQ to Max: about 6,000 credits a month, renewing on the 28th).
 - About 200 vidIQ credits per reel (6-7 pictures at 22, voiceover 28 per 1,000 characters), so about 4,400 a month for 22 reels. Check `vidiq_balance` before starting and say what the batch will cost; flag it if the balance won't cover the week.
 - Make the next week's five reels in one batch (best Thursday to Saturday) so Yinka approves once.
+- Check every slot date is really a weekday (`date -d 2026-12-05 +%A`) before naming files or captions. Saturday and Sunday belong to the long videos. Also check that time words in a script (e.g. "before December") still make sense on the air date.
 
 ## 1. Pick the topics
 Next unused ideas from `projects/content-and-marketing/video-ideas-bank.md` (now that the voice exists, any format works), or Yinka's inbox (`OneDrive\PA MoloneyStreetRe\video-ideas\1-inbox.txt`, see the video-script skill). Mark each idea used with the reel's file name. One idea per reel.
