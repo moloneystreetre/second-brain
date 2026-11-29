@@ -8,4 +8,4 @@ _Last updated: 2026-11-21. Update this when your focus shifts._
 
 ## Time-sensitive
 - **March 2027:** 1,000 subscribers.
-- **Every weekday:** data extract 18:00-19:00, platform update ~21:30, social posts after the update.
+- **Every weekday:** data extract 18:00-19:00, Nightly Refresh 19:00 (from 30 Nov 2026), social posts straight after the refresh lands (~19:25).

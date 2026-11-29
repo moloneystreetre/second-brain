@@ -85,7 +85,7 @@ Questions are free research: they tell us what the audience wants to learn.
    - Then tell Yinka in the thread what was posted and what's left to paste.
 
 ## Timing
-Best within a few hours of a post going up, so it fits after the nightly posts (after 21:30) or the next morning. Weekends are fine. On busy posts, answer the questions and "how do I start" comments first.
+Best within a few hours of a post going up, so it fits after the nightly posts (from about 19:30) or the next morning. Weekends are fine. On busy posts, answer the questions and "how do I start" comments first.
 
 ## Output format
 ```markdown

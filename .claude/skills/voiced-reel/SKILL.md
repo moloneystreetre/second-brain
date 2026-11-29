@@ -8,7 +8,7 @@ description: Make MoloneyStreetRe's daily voiced lesson reels (60-90s, vertical)
 A vertical lesson reel in the house long-video style, voiced with Yinka's cloned voice. Replaces the no-voice text reels of 24 Nov (batch 1). Example batch: `reels/2026-12-batch2-voiced/` in project files and OneDrive.
 
 ## Cadence and cost
-- **Every weekday, Monday to Friday**, at 22:15 London, after the nightly data post (Yinka, 28 Nov, after upgrading vidIQ to Max: about 6,000 credits a month, renewing on the 28th).
+- **Every weekday, Monday to Friday**, at 20:00 London, after the nightly data post (moved from 22:15 on 29 Nov when the Nightly Refresh moved to 19:00) (Yinka, 28 Nov, after upgrading vidIQ to Max: about 6,000 credits a month, renewing on the 28th).
 - About 200 vidIQ credits per reel (6-7 pictures at 22, voiceover 28 per 1,000 characters), so about 4,400 a month for 22 reels. Check `vidiq_balance` before starting and say what the batch will cost; flag it if the balance won't cover the week.
 - Make the next week's five reels in one batch (best Thursday to Saturday) so Yinka approves once.
 
