@@ -13,4 +13,4 @@ Grow the platform's audience and subscribers. Everything supports this: content 
 
 ## How I work
 - Solo founder: I build the platform, make the content and run marketing myself.
-- Weekday rhythm: market data pulled 18:00-19:00, platform updated around 21:30, social posts go out after that.
+- Weekday rhythm: market data pulled 18:00-19:00, Nightly Refresh updates the platform at 19:00 (from 30 Nov 2026, ~20 min), social posts go out straight after it lands.

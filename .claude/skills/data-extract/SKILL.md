@@ -5,7 +5,7 @@ description: Pull the day's NGX data from the investing.com stock screener (Valu
 
 # NGX Data Extract
 
-Pulls the investing.com stock screener for every NGX-listed stock and adds today's rows to the three master files that feed the ~21:30 moloneystreetre.com update. The later steps (platform update, social posts) all depend on this being right, so accuracy beats speed.
+Pulls the investing.com stock screener for every NGX-listed stock and adds today's rows to the three master files that feed the 19:00 Nightly Refresh of moloneystreetre.com (from 30 Nov 2026; was ~21:30), so finish before 19:00. The later steps (platform update, social posts) all depend on this being right, so accuracy beats speed.
 
 ## When it runs
 Monday to Friday, 18:00-19:00 London time, after the NGX close. Skip NGX public holidays (the screener will show the previous day's prices; flag it to Yinka rather than saving a duplicate day).
