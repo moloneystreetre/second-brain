@@ -412,6 +412,17 @@ def try_upload(st: dict) -> tuple[str, str]:
 
 # ── main ────────────────────────────────────────────────────────────────────
 
+def keep_awake() -> None:
+    """Stop Windows putting the PC back to sleep mid-run. After a timer wake it sleeps again after
+    about 2 minutes without a keypress; this holds it awake until the script exits."""
+    try:
+        import ctypes
+        ES_CONTINUOUS, ES_SYSTEM_REQUIRED = 0x80000000, 0x00000001
+        ctypes.windll.kernel32.SetThreadExecutionState(ES_CONTINUOUS | ES_SYSTEM_REQUIRED)
+    except Exception:
+        pass
+
+
 def excel_open(day: dt.date) -> list[str]:
     out = []
     for p in MASTER_DIR.glob("~$ngx_*.xlsx"):
@@ -456,6 +467,7 @@ def main() -> int:
         st.update(state="running", tries=st.get("tries", 0) + 1, started=now.isoformat(timespec="seconds"))
         write_status(st)
     log(f"NGX data extract for {day} ({why}){' - DRY RUN' if a.dry_run else ''}")
+    keep_awake()
 
     state, message = "failed", ""
     try:
