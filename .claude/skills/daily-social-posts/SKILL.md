@@ -34,7 +34,7 @@ If a figure is missing, write `[NUMBER: what is needed]`. Never fill a number fr
 5. Save to `projects/content-and-marketing/posts/YYYY-MM-DD.md` using the output format.
 6. WhatsApp is posted as **cards**, not text. Write a spec JSON and run `python3 tools/make_whatsapp_cards.py SPEC.json OUTDIR` to make `YYYY-MM-DD_HHMM_status-card.png` (1080x1920, for Status) and `YYYY-MM-DD_HHMM_channel-card.png` (1080x1350, for both Channels). Save both, plus a short caption file `YYYY-MM-DD_HHMM_whatsapp.txt` (one line + link), to `C:\Users\odbal\OneDrive\PA MoloneyStreetRe\whatsapp\` (London time of the run).
 7. Show Yinka the drafts and ask for the go-ahead with an Approve / Change something decision card (see `.claude/rules/approvals.md`), never by asking Yinka to type "go". If a Drive share is needed, ask for it on a card too ("I've shared it" / "Post it myself tonight"). **Never post without it.** The Drive files live in the odbalogun@gmail.com Google account, so Yinka must be signed into that account to see Share.
-8. After approval: build the reel, schedule Instagram, Facebook, TikTok and LinkedIn via Metricool, then **notify Yinka in the thread that posting is done**, with the planner links and the WhatsApp file name.
+8. After approval: build the reel, schedule Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts via Metricool, then **notify Yinka in the thread that posting is done**, with the planner links and the WhatsApp file name.
 
 Runs automatically every weekday at 19:25 London time as a scheduled task (was 21:45 until 27 Nov 2026). If the refresh hasn't landed it re-checks every 10 minutes, and tells Yinka if it still hasn't by 20:30.
 
@@ -50,11 +50,11 @@ Yinka's posts use a branded card (see `references/examples/weekly-street-note-li
 - Footer line: "Research and education, not personal advice."
 Colours: forest green header (#1E3F11 to #122A0C), white title, cream/light body, gold accents (#D4A85A).
 
-## Reel with music (Instagram, Facebook, TikTok, LinkedIn)
+## Reel with music (Instagram, Facebook, TikTok, LinkedIn, YouTube Shorts)
 Still images can't carry music, so each day's card also becomes a 15-second vertical reel:
 1. Save the card image (e.g. `projects/content-and-marketing/posts/YYYY-MM-DD-card.png`).
 2. Run `python3 tools/card_to_reel.py CARD.png OUT.mp4 references/music/msre-fusion-30s.mp3` (needs ffmpeg and Pillow). It puts the card on the forest-green background with a slow zoom, the site URL, the disclaimer line and the house Afrobeat fusion track.
-3. Post it as an Instagram Reel, a Facebook Reel, a TikTok video and a LinkedIn video post (with the LinkedIn caption). YouTube can take it as a Short.
+3. Post it as an Instagram Reel, a Facebook Reel, a TikTok video and a LinkedIn video post (with the LinkedIn caption) and a YouTube Short on the main @moloneystreetre channel (Yinka asked 30 Nov 2026: YouTube Shorts in every daily posting).
 4. Music is MoloneyStreetRe's own AI-generated track (vidIQ). For longer videos (up to about 2 min 50 s) use `references/music/msre-fusion-171s.mp3`. Never use platform "trending" commercial songs on a business account.
 
 ## Posting via Metricool
@@ -74,7 +74,7 @@ Account links are in `references/social-accounts.md`.
 - **Threads:** 1-3 short sentences, a hook or question, link. No more than 2 hashtags.
 - **X (@StreetMolo46005):** under 280 characters including link, 1-2 hashtags.
 - **TikTok (@moloneystreet):** caption under 150 characters plus 3-5 hashtags, and a 15-30 second talking-point outline (hook, one point, call to action) Yinka can record.
-- **YouTube:** a Shorts title (under 60 characters) and description (2-3 lines + link + hashtags), reusing the TikTok outline. Skip on days with no video.
+- **YouTube Shorts (every day, from 30 Nov 2026):** a Shorts title (under 60 characters) and description (2-3 lines + link + disclaimer + hashtags incl. #Shorts). Post the daily reel with `youtubeData` {title, type "short", privacy "public", madeForKids false, category "EDUCATION"}.
 
 Core hashtags: #NGX #NigerianStocks #MSReAnalytics #Investing. Rotate in #NigerianExchange #InvestingInNigeria #MoloneyStreetRe.
 
