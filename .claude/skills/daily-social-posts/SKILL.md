@@ -1,6 +1,6 @@
 ---
 name: daily-social-posts
-description: Turn tonight's moloneystreetre.com platform update (today.html) into ready-to-approve posts for WhatsApp Status and Channels, Instagram, Threads, Facebook, LinkedIn, X, TikTok and YouTube. Use Monday to Friday after the 19:00 Nightly Refresh, or when Yinka says "do tonight's posts", "write the daily posts" or "post the update".
+description: Turn tonight's moloneystreetre.com platform update (today.html) into ready-to-approve posts for WhatsApp Status and Channels, Instagram, Threads, Facebook, LinkedIn, X, TikTok and YouTube. Use Monday to Friday after the Nightly Refresh (19:00 Lagos = ~18:00 London in winter); posts go out at 18:30 London, or when Yinka says "do tonight's posts", "write the daily posts" or "post the update".
 ---
 
 # Daily Social Posts
@@ -8,7 +8,7 @@ description: Turn tonight's moloneystreetre.com platform update (today.html) int
 Turns the weekday platform update into one draft post per platform, all pointing people to www.moloneystreetre.com. Goal: drive subscribers toward 1,000 by March 2027.
 
 ## When it runs
-Monday to Friday, straight after the 19:00 Nightly Refresh of the platform (London time, from 30 Nov 2026; it was ~21:30 before). The refresh takes about 20 minutes. It has finished when today.html's Last-Modified header is today after 19:00 and the page header shows today's date. Never write posts from data older than today's update.
+Monday to Friday, straight after the Nightly Refresh (19:00 Lagos = 18:00 London in winter, 19:00 London in summer; usually lands ~18:20). It has finished when today.html's Last-Modified header is today after 18:00 London and the page header shows today's date. **Posts go out at 18:30 London** (Yinka, 30 Nov 2026), or 5 minutes after approval if that is later. Never write posts from data older than today's update.
 
 ## Inputs
 1. **Today's platform update** at https://moloneystreetre.com/today.html. Read the page; if it can't be fetched or still shows yesterday's date, ask Yinka to paste it. Needed: what changed on the platform tonight and the day's key NGX figures (index close and % move, top gainers and losers, volume, any notable news).
@@ -36,7 +36,7 @@ If a figure is missing, write `[NUMBER: what is needed]`. Never fill a number fr
 7. Show Yinka the drafts and ask for the go-ahead with an Approve / Change something decision card (see `.claude/rules/approvals.md`), never by asking Yinka to type "go". If a Drive share is needed, ask for it on a card too ("I've shared it" / "Post it myself tonight"). **Never post without it.** The Drive files live in the odbalogun@gmail.com Google account, so Yinka must be signed into that account to see Share.
 8. After approval: build the reel, schedule Instagram, Facebook, TikTok, LinkedIn and YouTube Shorts via Metricool, then **notify Yinka in the thread that posting is done**, with the planner links and the WhatsApp file name.
 
-Runs automatically every weekday at 19:25 London time as a scheduled task (was 21:45 until 27 Nov 2026). If the refresh hasn't landed it re-checks every 10 minutes, and tells Yinka if it still hasn't by 20:30.
+Runs automatically every weekday at 18:12 London as a scheduled task (was 19:25 until 30 Nov 2026). If the refresh hasn't landed it re-checks every 5 minutes, builds the reel before asking for approval so it's ready, and tells Yinka if the refresh still hasn't landed by 19:30.
 
 ## House card style
 Yinka's posts use a branded card (see `references/examples/weekly-street-note-linkedin-2026-W47.png`). For each day, also draft the card text:
