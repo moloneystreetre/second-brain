@@ -1,0 +1,130 @@
+---
+name: research-notes
+description: Write MoloneyStreetRe research notes (a stock, sector or theme on the NGX, or a summary of research Yinka shares) and platform update notes (what's new on moloneystreetre.com), ready for Yinka to approve. Use when Yinka says "research note on X", "write up X", "summarise this research", "write up the platform update", "what's new note" or "release notes".
+---
+
+# Research Notes and Platform Update Notes
+
+Two write-ups, one skill. Both feed the platform and subscriber growth (1,000 by March 2027), and both lay the ground for the first paid offer: the free summary pulls people in, the full note is the subscriber reward.
+
+| Mode | Yinka says | Output |
+|---|---|---|
+| **A. Research note** | "research note on MTNN", "write up the banks", "summarise this research" (with a paste, PDF or link) | A Street Research note for the platform, plus a teaser for social |
+| **B. Platform update note** | "write up the platform update", "what's new note", "release notes for the new screener" | A What's New note for the site, a subscriber announcement and a short social announcement |
+
+If the ask could be either, it's a research note when it's about the market and a platform update note when it's about the site.
+
+---
+
+## Mode A: Research note
+
+### Inputs
+1. **The subject:** one stock, a few stocks to compare, a sector (e.g. "tier-1 banks"), or a theme (e.g. "dividend season", "stocks near their 52-week low").
+2. **Our data:** the three master Excel files from the daily data extract. Pull the figures with the snapshot tool instead of reading the sheets by eye:
+   ```
+   python3 tools/ngx_stock_snapshot.py MASTER_DIR MTNN [AIRTELAFRI ...] [--date YYYY-MM-DD] [--json OUT.json]
+   ```
+   MASTER_DIR is `C:\Users\odbal\MoloneyStreetRe\data\ngx` on Yinka's PC (stage the three files, or run it there), or the latest `/mnt/project-files/data-extract/YYYY-MM-DD/` copy. It prints price, price history (1 week, 1 month, 3 months, since February), valuation and financials, plus a comparison table when there is more than one symbol. Read-only.
+3. **Tonight's platform view:** https://moloneystreetre.com/today.html (read it in the browser; curl is blocked) for the stock's score, tier and any tier change. The platform's own scores are the headline; screener figures back them up.
+4. **Research Yinka shares** (annual report, results, a filing, an article, his own notes): summarise it in our words. Never copy whole paragraphs.
+5. **NGX filings and corporate actions** (results dates, dividends, AGMs, rights issues) when they matter to the note.
+
+If a figure is missing, write `[NUMBER: what is needed]`. Never fill a number from memory.
+
+### Data watch-outs
+- Columns behind the screener paywall come through as 0 or "Upgrade to Pro+". The tool shows them as n/a: leave them out, never report a zero.
+- Banks don't report EBITDA, and their "free cash flow" swings with customer deposits. Use P/E, P/B, net profit, EPS and book value per share for banks instead.
+- "Change from 52wk Low" is stored with an odd sign in the screener. Check the 52-week range against the price history before quoting it, or leave it out.
+- The screener's Buy/Sell signal columns are never used in public text (the tool leaves them out on purpose).
+- If a stock's data date is older than the others (it missed a day's extract), say "as of DD/MM/YYYY" for that stock.
+
+### Structure (Street Research note)
+Write it in this order. Full note: 600-900 words for one stock, up to 1,200 for a sector or comparison.
+
+1. **Title:** plain and curious, not hype. E.g. "MTN Nigeria: big profits, thin equity. What's going on?" Under it: "The MoloneyStreetRe · Street Research · DD Mon YYYY".
+2. **The short version** (3 bullet points, about 60 words): what the note finds, in words a beginner gets. This is the free part.
+3. **What the company does and how it makes money** (2-3 sentences).
+4. **The numbers, in plain words:** 4-6 key figures, each with what it means. Spell out jargon the first time: "Price to Earnings (P/E) of 11.5 times: you pay about ₦11.50 for every ₦1 of yearly profit." Compare with peers or the stock's own history where it helps.
+5. **The price story:** how the price has moved (1 month, 3 months, since February), where it sits against its 50- and 200-day averages, in neutral words ("trading below its 200-day average"), never "oversold, buy".
+6. **What to watch:** 2-4 upcoming things (results date, dividend, policy, FX) and the main risks. Every positive gets its risk next to it.
+7. **Check it yourself:** 2-3 steps a reader can take on moloneystreetre.com to follow the stock.
+8. **Footer:** "Research and education, not personal advice. Past performance is not a reliable guide to future results." Then "Full data and nightly scores at moloneystreetre.com."
+
+### Teaser for social
+After the note, write a short teaser set that the daily or weekend posting can use: Instagram/Facebook caption (60-100 words, hook first line), LinkedIn (100-150 words, analytical), X (under 280 characters), and WhatsApp Channel (3-4 lines). Each ends with the link and the disclaimer. Card text for `tools/make_card.py` if Yinka wants a card: label STREET RESEARCH, title, 2-4 sentence summary.
+
+---
+
+## Mode B: Platform update note
+
+### Inputs
+What changed on moloneystreetre.com: Yinka's description, a list of changes or commits, screenshots, or the page itself (read it in the browser). Ask once for anything unclear: what changed, who it helps, where it lives on the site, and whether it's free or for subscribers.
+
+### Structure
+1. **What's New note for the site** (80-200 words): a title that says the benefit ("Now you can see every stock's 52-week range in one place"), the date, 1-3 short paragraphs (what it is, who it helps, where to find it), and a "how to use it" line. Beginner-first.
+2. **Changelog line:** one line appended to `projects/platform-enhancement/changelog.md`: `DD/MM/YYYY · <change in plain words> · <page link>`. Create the file if it doesn't exist.
+3. **Subscriber announcement** (WhatsApp Channel / email, 3-5 lines): the benefit up front, the link at the end.
+4. **Social announcement:** one short post each for Instagram/Facebook, LinkedIn, X and Threads. Bigger updates can also become a voiced reel or video script: say so, and hand that to the `voiced-reel` or `video-script` skill if Yinka agrees.
+
+Small fixes (typos, a bug fix nobody saw) only get a changelog line, not an announcement.
+
+---
+
+## Voice
+- Public tone: professional with some humour (`.claude/rules/public-content.md`). Credible on markets, human and approachable.
+- Short paragraphs, plain English, explain every bit of jargon, never talk down to experienced traders.
+- Write the brand as **The MoloneyStreetRe** (capital T). Never all caps, never lower-case "the".
+- British English. Dates in text as "30 Nov 2026"; dates in data as dd/mm/yyyy.
+- For anything Yinka will read aloud (a reel or video from the note), follow `references/examples/yinka-script-style.md`.
+
+## Sources (public text)
+Follow "Sources in public content" in `.claude/rules/public-content.md`:
+- NGX information (prices, moves, market cap, filings, corporate actions) is stated as NGX market data or our MSRe data. No source names, no source logos.
+- Never name other research, news or data sites in the note or the posts.
+- A non-NGX fact (macro, a merger report): leave it out if you can. If it's essential, state it plainly without the outlet and flag it to Yinka in the drafts message.
+- Every figure's real source goes in the internal **Source figures** list at the top of the file. It is never published.
+
+## Compliance check (must pass before showing Yinka)
+MoloneyStreetRe is not authorised by the FCA (UK) or SEC Nigeria, so everything is research and education only.
+- No buy, sell or hold calls, no "undervalued so buy", no price targets or fair values, no "guaranteed", "risk-free", "can't lose", "to the moon", "double your money".
+- Describe, don't recommend: "trades at 4.7 times earnings, below its peers" is fine; "cheap, get in now" is not.
+- Every positive is paired with its main risk.
+- Past performance always carries: "Past performance is not a reliable guide to future results."
+- Footer disclaimer in the note and in every teaser: "Research and education, not personal advice."
+- No promotion of brokers, apps, crypto or schemes.
+- No figure without a source in the Source figures list.
+Mark the file **Compliance: PASS** or list what needs Yinka's eye.
+
+## Steps
+1. Work out the mode and the subject. Ask in one line only if it truly can't be worked out.
+2. Gather the inputs (snapshot tool, today.html, anything Yinka shared). Check figures against each other; flag mismatches.
+3. Write the note and the teaser or announcement set.
+4. Run the compliance check and fix anything that fails.
+5. Save:
+   - Research notes: `projects/platform-enhancement/research/YYYY-MM-DD-<slug>.md`
+   - Platform update notes: `projects/platform-enhancement/updates/YYYY-MM-DD-<slug>.md` (+ the changelog line)
+   - Copy to OneDrive `C:\Users\odbal\OneDrive\PA MoloneyStreetRe\research\` (Yinka looks there).
+6. Send Yinka the note and the teaser in one message, then an **Approve / Change something** decision card (`.claude/rules/approvals.md`). Recommend Approve only if compliance passed.
+7. After approval: Yinka publishes the note on the site (Claude has no access to publish it). Social teasers are scheduled through Metricool like the daily posts (LinkedIn on the Analytics profile only), at a time that doesn't clash with the 19:00 market posts or the 11:00 voiced reel. Notify Yinka when it's done.
+
+## Output format
+```markdown
+# Research note: <title> (YYYY-MM-DD)
+**Mode:** Research note / Platform update note
+**Subject:** <symbols, sector or feature>
+**Data as of:** DD/MM/YYYY
+**Source figures:** (each figure + its real source; internal only)
+**Compliance:** PASS / notes
+**Flags for Yinka:** (non-NGX facts, mismatches, anything to check)
+
+## Note
+(the full note, ready to paste into the site)
+
+## Teasers / Announcement
+### Instagram / Facebook
+### LinkedIn
+### X
+### Threads (platform updates)
+### WhatsApp Channel
+### Card text (optional)
+```

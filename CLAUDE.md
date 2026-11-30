@@ -12,7 +12,7 @@ Grow subscribers: **1,000 subscribers by March 2027.** Content, marketing and pl
 @context/current-priorities.md
 @context/goals.md
 
-Rules in `.claude/rules/` load automatically: communication style, public content, the weekday schedule, one-tap approvals, and the daily PA routine ("morning", "data extract", "social posts", "status", "remember…").
+Rules in `.claude/rules/` load automatically: communication style, public content, the weekday schedule, one-tap approvals, and the daily PA routine ("morning", "data extract", "social posts", "research note on…", "status", "remember…").
 
 ## Tools and integrations
 - **Daily tools:** WhatsApp, Instagram, Threads, Facebook, LinkedIn, X, TikTok, YouTube, investing.com, Claude / Claude Code.
@@ -29,7 +29,9 @@ Skills are built organically: when the same request comes up repeatedly, turn it
 3. ~~**Video scripting**~~ built: `.claude/skills/video-script/` (scripts saved to `projects/content-and-marketing/scripts/`).
 4. ~~**Engagement replies**~~ built: `.claude/skills/comment-replies/` (drafts saved to `projects/content-and-marketing/replies/`, viewer questions logged to `viewer-questions.md`).
 5. ~~**Daily voiced reels**~~ built: `.claude/skills/voiced-reel/` (Yinka's cloned vidIQ voice, picture per scene, captions; `tools/voiced_reel.py`).
-6. **NGX research and platform update notes:** summarise research and write up each platform update.
+6. ~~**NGX research and platform update notes**~~ built: `.claude/skills/research-notes/` (research notes saved to `projects/platform-enhancement/research/`, platform update notes to `updates/` + `changelog.md`; figures via `tools/ngx_stock_snapshot.py`).
+
+Backlog is clear. Add the next skill here when a request starts repeating.
 
 Top three to hand off first: social posting, video scripting and recording, data extraction.
 
