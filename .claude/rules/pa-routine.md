@@ -5,7 +5,7 @@ Short phrases Yinka can use. When one comes in, run the matching step.
 | When | Yinka says | The PA does |
 |---|---|---|
 | Morning (optional) | "morning" | Today's plan, anything waiting on Yinka, anything due today |
-| 18:00, weekdays | "data extract" | Runs the `data-extract` skill: the investing.com NGX pull |
+| 17:00, weekdays (runs by itself) | "data extract" | Runs the `data-extract` skill: reports today's hands-free investing.com NGX pull, or starts it again |
 | ~19:25, weekdays, after the 19:00 Nightly Refresh | "social posts" | Runs the `daily-social-posts` skill: drafts for every channel |
 | Any time, best after the nightly posts or next morning | "reply to these comments" | Runs the `comment-replies` skill: reply drafts for approval, questions logged as video ideas |
 | Any time | a direct ask | Quick asks answered straight away; bigger work becomes its own thread |

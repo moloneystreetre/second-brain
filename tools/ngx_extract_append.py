@@ -2,7 +2,7 @@
 """Append one day's investing.com NGX screener tables to the master Excel files.
 
 Usage:
-    python3 tools/ngx_extract_append.py CAPTURE.json MASTER_DIR [--date YYYY-MM-DD] [--dry-run]
+    python3 tools/ngx_extract_append.py CAPTURE.json MASTER_DIR [--date YYYY-MM-DD] [--dry-run] [--backup-dir DIR]
 
 CAPTURE.json holds the three screener tabs as read from the page:
     {"date": "2026-11-24",
@@ -109,18 +109,14 @@ def check_and_build(name, tab, master_path, day):
     return wb, ws, rows, errors
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("capture")
-    ap.add_argument("master_dir")
-    ap.add_argument("--date")
-    ap.add_argument("--dry-run", action="store_true")
-    a = ap.parse_args()
+def append_day(cap, master_dir, day, dry_run=False, backup_dir=None, log=print):
+    """Check the capture against the master files and, unless dry_run, append it.
 
-    cap = json.loads(Path(a.capture).read_text(encoding="utf-8"))
-    day = dt.datetime.strptime(a.date or cap["date"], "%Y-%m-%d")
-    master_dir = Path(a.master_dir)
-
+    Returns a list of error strings (empty when the day was checked, and saved if not dry_run).
+    With backup_dir, a copy of each original goes to backup_dir/<name>.<YYYY-MM-DD>-pre.xlsx;
+    without it, a timestamped .bak copy is left next to the file (the original behaviour).
+    """
+    master_dir = Path(master_dir)
     built, all_errors = {}, []
     for name, fname in TABS.items():
         if name not in cap:
@@ -129,22 +125,42 @@ def main():
         wb, ws, rows, errors = check_and_build(name, cap[name], master_dir / fname, day)
         built[name] = (wb, ws, rows, master_dir / fname)
         all_errors += errors
-
     if all_errors:
-        print("STOPPED, nothing written:")
-        print("\n".join("  - " + e for e in all_errors))
-        sys.exit(1)
+        return all_errors
 
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M")
     for name, (wb, ws, rows, path) in built.items():
-        print(f"{name}: {len(rows)} rows for {day.date()}")
-        if a.dry_run:
+        log(f"{name}: {len(rows)} rows for {day.date()}")
+        if dry_run:
             continue
-        shutil.copy2(path, path.with_suffix(f".{stamp}.bak"))
+        if backup_dir:
+            Path(backup_dir).mkdir(parents=True, exist_ok=True)
+            shutil.copy2(path, Path(backup_dir) / f"{path.stem}.{day:%Y-%m-%d}-pre.xlsx")
+        else:
+            shutil.copy2(path, path.with_suffix(f".{stamp}.bak"))
         for r in rows:
             ws.append(r)
             ws.cell(row=ws.max_row, column=1).number_format = "mm-dd-yy"  # Excel built-in short date: shows dd/mm/yyyy on a UK PC, same as earlier rows
         wb.save(path)
+    return []
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("capture")
+    ap.add_argument("master_dir")
+    ap.add_argument("--date")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--backup-dir", help="put dated copies of the originals here instead of .bak files")
+    a = ap.parse_args()
+
+    cap = json.loads(Path(a.capture).read_text(encoding="utf-8"))
+    day = dt.datetime.strptime(a.date or cap["date"], "%Y-%m-%d")
+    errors = append_day(cap, a.master_dir, day, a.dry_run, a.backup_dir)
+    if errors:
+        print("STOPPED, nothing written:")
+        print("\n".join("  - " + e for e in errors))
+        sys.exit(1)
     print("DRY RUN, nothing written." if a.dry_run else "Saved.")
 
 
