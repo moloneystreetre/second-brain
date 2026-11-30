@@ -4,3 +4,4 @@ CLAUDE.local.md
 node_modules/
 *.mp4
 projects/content-and-marketing/reels/*.png
+__pycache__/
