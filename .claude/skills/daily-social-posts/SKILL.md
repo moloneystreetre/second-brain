@@ -1,6 +1,6 @@
 ---
 name: daily-social-posts
-description: Turn tonight's moloneystreetre.com platform update (today.html) into ready-to-approve posts for WhatsApp Status and Channels, Instagram, Threads, Facebook, LinkedIn, X, TikTok and YouTube. Use Monday to Friday after the Nightly Refresh (19:00 Lagos = ~18:00 London in winter); posts go out at 18:30 London, or when Yinka says "do tonight's posts", "write the daily posts" or "post the update".
+description: Turn tonight's moloneystreetre.com platform update (today.html) into ready-to-approve posts for WhatsApp Status and Channels, Instagram, Threads, Facebook, LinkedIn, X, TikTok and YouTube. Use Monday to Friday after the Nightly Refresh (19:00 Lagos = ~18:00 London in winter); posts go out at 19:00 London, or when Yinka says "do tonight's posts", "write the daily posts" or "post the update".
 ---
 
 # Daily Social Posts
@@ -8,7 +8,7 @@ description: Turn tonight's moloneystreetre.com platform update (today.html) int
 Turns the weekday platform update into one draft post per platform, all pointing people to www.moloneystreetre.com. Goal: drive subscribers toward 1,000 by March 2027.
 
 ## When it runs
-Monday to Friday, straight after the Nightly Refresh (19:00 Lagos = 18:00 London in winter, 19:00 London in summer; usually lands ~18:20). It has finished when today.html's Last-Modified header is today after 18:00 London and the page header shows today's date. **Posts go out at 18:30 London** (Yinka, 30 Nov 2026), or 5 minutes after approval if that is later. Never write posts from data older than today's update.
+Monday to Friday, straight after the Nightly Refresh (19:00 Lagos = 18:00 London in winter, 19:00 London in summer; usually lands ~18:20). It has finished when today.html's Last-Modified header is today after 18:00 London and the page header shows today's date. **Posts go out at 19:00 London** (Yinka, 30 Nov 2026), or 5 minutes after approval if that is later. Never write posts from data older than today's update.
 
 ## Inputs
 1. **Today's platform update** at https://moloneystreetre.com/today.html. Read the page; if it can't be fetched or still shows yesterday's date, ask Yinka to paste it. Needed: what changed on the platform tonight and the day's key NGX figures (index close and % move, top gainers and losers, volume, any notable news).
