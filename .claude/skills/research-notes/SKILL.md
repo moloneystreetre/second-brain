@@ -49,6 +49,7 @@ Write it in this order. Full note: 600-900 words for one stock, up to 1,200 for 
 6. **What to watch:** 2-4 upcoming things (results date, dividend, policy, FX) and the main risks. Every positive gets its risk next to it.
 7. **Check it yourself:** 2-3 steps a reader can take on moloneystreetre.com to follow the stock.
 8. **Footer:** "Research and education, not personal advice. Past performance is not a reliable guide to future results." Then "Full data and nightly scores at moloneystreetre.com."
+9. **Signature and logo** (Yinka, 30 Nov 2026): every note ends with our small logo and the signature "Yinka Balogun / Founder, The MoloneyStreetRe / www.moloneystreetre.com". The publish pack adds it to every format (logo in `blog.html` and `blog.md`, from moloneystreetre.com/assets/FullLogo_NoBuffer.png; text signature in the LinkedIn and Facebook versions, where you add the logo as an image when posting). Don't type it into the note by hand.
 
 ### Teaser for social
 After the note, write a short teaser set that the daily or weekend posting can use: Instagram/Facebook caption (60-100 words, hook first line), LinkedIn (100-150 words, analytical), X (under 280 characters), and WhatsApp Channel (3-4 lines). Each ends with the link and the disclaimer. Card text for `tools/make_card.py` if Yinka wants a card: label STREET RESEARCH, title, 2-4 sentence summary.

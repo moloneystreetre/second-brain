@@ -9,6 +9,9 @@ NOTE.md is a file written by the research-notes skill. Only its "## Note" sectio
 "## Teasers" section, its "### LinkedIn" and "### Instagram / Facebook" posts are copied too.
 
 Writes to OUT_DIR:
+  Every format ends with the signature (Yinka Balogun, Founder, The MoloneyStreetRe, site link);
+  blog.html and blog.md also show our small logo (served from moloneystreetre.com/assets).
+
   blog.html             standalone page: title, meta description, social preview tags, article
                         schema, house colours. Upload to a blog, or open it in a browser and copy the
                         article into a LinkedIn article or a blog editor (headings and bold paste across).
@@ -34,6 +37,10 @@ from pathlib import Path
 SITE = "https://www.moloneystreetre.com"
 BANNED = [".xlsx", "master file", "screener", "investing.com"]
 DEFAULT_TAGS = ["NGX", "NigerianStocks", "MSReAnalytics", "Investing"]
+# Our own logo, as served by moloneystreetre.com (Yinka, 30 Nov 2026: every note ends with a signature and our small logo).
+LOGO_URL = SITE + "/assets/FullLogo_NoBuffer.png"
+AUTHOR = "Yinka Balogun"
+ROLE = "Founder, The MoloneyStreetRe"
 FB_HEAD = "📌"
 
 
@@ -142,6 +149,10 @@ main {{ padding:24px 16px 48px; }}
 h2, h3 {{ font-family:system-ui, sans-serif; color:var(--green); margin-top:1.8em; }}
 strong {{ color:var(--green2); }}
 a {{ color:var(--green); }}
+.signature {{ margin-top:40px; padding-top:20px; border-top:1px solid #d9d2bd; font-family:system-ui, sans-serif; }}
+.signature img {{ height:36px; width:auto; display:block; margin-bottom:10px; }}
+.signature .name {{ font-weight:700; color:var(--green); }}
+.signature .role, .signature a {{ font-size:15px; color:var(--muted); }}
 .cta {{ margin-top:40px; padding:20px; border-left:4px solid var(--gold); background:#fff; font-family:system-ui, sans-serif; }}
 .disclaimer {{ color:var(--muted); font-size:15px; }}
 </style>
@@ -156,6 +167,12 @@ a {{ color:var(--green); }}
 <article>
 {body}
 </article>
+<div class="signature">
+<img src="{logo}" alt="The MoloneyStreetRe logo">
+<div class="name">{author}</div>
+<div class="role">{role}</div>
+<a href="{site}">www.moloneystreetre.com</a>
+</div>
 <div class="cta"><strong>Want the nightly scores behind this note?</strong><br>Every NGX stock, scored every weeknight at <a href="{site}">moloneystreetre.com</a>.</div>
 </main>
 </body>
@@ -168,6 +185,9 @@ def main():
     ap.add_argument("note")
     ap.add_argument("out_dir")
     ap.add_argument("--description", help="meta description, about 150 characters (default: first summary point)")
+    ap.add_argument("--author", default=AUTHOR, help=f"signature name (default: {AUTHOR})")
+    ap.add_argument("--role", default=ROLE, help=f"signature line under the name (default: {ROLE})")
+    ap.add_argument("--logo", default=LOGO_URL, help="logo image URL for the HTML/Markdown signature")
     ap.add_argument("--url", help="the page's final web address, once known (adds canonical and og:url tags)")
     ap.add_argument("--tags", help="comma-separated tags (default: NGX, NigerianStocks, MSReAnalytics, Investing)")
     a = ap.parse_args()
@@ -207,18 +227,22 @@ def main():
         "keywords": ", ".join(tags), **({"mainEntityOfPage": url} if url else {})}, ensure_ascii=False)
     (out / "blog.html").write_text(PAGE.format(
         title=html.escape(title), desc=html.escape(desc), keywords=html.escape(", ".join(tags)), canonical=canonical,
-        schema=schema, date_text=html.escape(date_text), body=to_html(body), site=SITE), encoding="utf-8")
+        schema=schema, date_text=html.escape(date_text), body=to_html(body), site=SITE, logo=html.escape(a.logo),
+        author=html.escape(a.author), role=html.escape(a.role)), encoding="utf-8")
 
     front = "\n".join(["---", f'title: "{title}"', f'description: "{desc}"', f"date: {date}",
                        f"slug: {slug}", "author: The MoloneyStreetRe",
                        "tags: [" + ", ".join(tags) + "]", "---", ""])
-    (out / "blog.md").write_text(front + f"\n# {title}\n\n*{date_text}*\n\n" + body + "\n", encoding="utf-8")
+    sig_md = (f"\n\n---\n\n![The MoloneyStreetRe logo]({a.logo})\n\n"
+              f"**{a.author}**  \n{a.role}  \n[www.moloneystreetre.com]({SITE})\n")
+    sig_txt = f"\n\n—\n{a.author}\n{a.role}\nwww.moloneystreetre.com"
+    (out / "blog.md").write_text(front + f"\n# {title}\n\n*{date_text}*\n\n" + body + sig_md, encoding="utf-8")
 
     hashtags = " ".join("#" + t for t in tags)
     (out / "linkedin-article.txt").write_text(
-        f"TITLE: {title}\n\n{date_text}\n\n{to_text(body)}\n\n{hashtags}\n", encoding="utf-8")
+        f"TITLE: {title}\n\n{date_text}\n\n{to_text(body)}{sig_txt}\n\n{hashtags}\n", encoding="utf-8")
     (out / "facebook-post.txt").write_text(
-        f"📊 {title}\n{date_text}\n\n{to_text(body, facebook=True)}\n\n{hashtags}\n", encoding="utf-8")
+        f"📊 {title}\n{date_text}\n\n{to_text(body, facebook=True)}{sig_txt}\n\n{hashtags}\n", encoding="utf-8")
 
     teasers = section(text, "Teasers")
     for name, fname in (("LinkedIn", "linkedin-post.txt"), ("Instagram / Facebook", "facebook-short.txt")):

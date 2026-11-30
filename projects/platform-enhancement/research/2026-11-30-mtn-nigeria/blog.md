@@ -48,3 +48,11 @@ On 30 Nov the shares closed at ₦796.50. That's about 5% lower than a week ago,
 
 Research and education, not personal advice. Past performance is not a reliable guide to future results.
 Full data and nightly scores at moloneystreetre.com.
+
+---
+
+![The MoloneyStreetRe logo](https://www.moloneystreetre.com/assets/FullLogo_NoBuffer.png)
+
+**Yinka Balogun**  
+Founder, The MoloneyStreetRe  
+[www.moloneystreetre.com](https://www.moloneystreetre.com)
