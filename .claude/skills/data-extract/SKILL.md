@@ -1,20 +1,38 @@
 ---
 name: data-extract
-description: Pull the day's NGX data from the investing.com stock screener (Valuation, Technical and Financials tabs) and append it to Yinka's three master Excel files. Use Monday to Friday 18:00-19:00 London time, or when Yinka says "data extract", "pull today's data" or "do the extract".
+description: Pull the day's NGX data from the investing.com stock screener (Valuation, Technical and Financials tabs) and append it to Yinka's three master Excel files. Runs by itself on Yinka's computer on weekdays from 17:00 London time; use this skill when Yinka says "data extract", "pull today's data" or "do the extract", or presses the Data extract button, to report on (or start) today's run.
 ---
 
 # NGX Data Extract
 
-Pulls the investing.com stock screener for every NGX-listed stock and adds today's rows to the three master files that feed the 19:00 Nightly Refresh of moloneystreetre.com (from 30 Nov 2026; was ~21:30), so finish before 19:00. The later steps (platform update, social posts) all depend on this being right, so accuracy beats speed.
+Pulls the investing.com stock screener for every NGX-listed stock and adds today's rows to the three master files that feed the server's Nightly Refresh of moloneystreetre.com. The later steps (platform update, social posts) all depend on this being right, so accuracy beats speed.
 
-## When it runs
-Monday to Friday, 18:00-19:00 London time, after the NGX close. Skip NGX public holidays (the screener will show the previous day's prices; flag it to Yinka rather than saving a duplicate day).
+**Timing.** The server runs on Lagos time: data check email 18:40 WAT, Vine Edge Daily 18:45 WAT, **Nightly Refresh 19:00 WAT**. Lagos is one hour ahead of London in winter (GMT) and level with it in summer (BST), so in winter the Nightly Refresh starts at **18:00 London**. The extract has to be finished, and the files on the server, before then.
+
+## How it runs (hands-free, from 1 Dec 2026)
+A script on Yinka's computer does the whole extract with no clicks and no Save dialog:
+- `tools/ngx_extract_local.py`, run from the local clone `C:\Users\odbal\second-brain` by the Task Scheduler task **MSRe NGX Data Extract** (set up with `scripts/install_ngx_extract_task.ps1`). The task starts it every 10 minutes on weekdays from 17:00 to 21:30 London time; the script runs once a day from 17:00, retries a failed run at the next start (up to 4 tries), and otherwise exits at once.
+- It opens the screener in Yinka's own Google Chrome, in a separate profile kept only for this (`%LOCALAPPDATA%\MoloneyStreetRe\chrome-extract`), rejects non-essential cookies, sets the country to Nigeria, reads the three tabs page by page, runs the quality checks below, backs up the masters to `_backups\<file>.<YYYY-MM-DD>-pre.xlsx` and appends today's rows.
+- Why Chrome and not a headless browser: Cloudflare stops Playwright-launched browsers with "Just a moment…" (the old office-PC download failed every day from 2 Nov 2026). An ordinary Chrome window that the script only attaches to goes straight through (tested 30 Nov 2026: same 141 rows and values as the browser-pane run).
+- Results go to `C:\Users\odbal\MoloneyStreetRe\data\ngx\_extract\`: `status.json` (today's state: running, done, stopped or failed, with a message), `YYYY-MM-DD-summary.txt` (the summary below), `YYYY-MM-DD.json` (the capture) and `YYYY-MM-DD.log`.
+- It needs the computer switched on and Yinka signed in to Windows. A locked screen is fine; the task wakes a sleeping computer if Windows wake timers are allowed.
+
+## When Yinka asks for the extract (button or words)
+1. Read `_extract\status.json` in the data folder (folder access, already approved).
+2. **done** today: post `_extract\YYYY-MM-DD-summary.txt`, plus anything worth flagging.
+3. **running**: say so and check again in a few minutes.
+4. **failed**, not run yet, or Yinka wants another go: create an empty file `_extract\run_extract.request`. The task picks it up at its next start (every 10 minutes, 17:00 to 21:30 on weekdays). Check `status.json` again after ~10 minutes and report.
+5. **stopped** (a quality check failed: columns changed, row count, duplicate date): don't force it. Tell Yinka exactly which check failed.
+6. If the computer can't be reached, nothing can run: say so. Use the manual steps below only when someone is at the computer and the script keeps failing.
+
+## Holidays
+Skip NGX public holidays (the screener will show the previous day's prices; flag it to Yinka rather than saving a duplicate day). The script flags a day where nearly every price matches the day before.
 
 ## Source
 - Page: https://uk.investing.com/stock-screener
 - Country filter: **NG** (Primary Listing: Nigeria, NGX). No other filters. Expect about **143 stocks** (141 until 24 Nov 2026; AIRTELAFRI and SEPLAT appeared on 25 Nov).
 - Tabs, in this order: **Valuation**, **Technical**, **Financials**.
-- Use the built-in browser on Yinka's computer (site already allowed). If a cookie banner appears, choose the option that declines non-essential cookies.
+- The script uses Yinka's Chrome (extract profile). For the manual steps, use the built-in browser on Yinka's computer (site already allowed). If a cookie banner appears, choose the option that declines non-essential cookies.
 
 ## Master files
 | Tab | File | Sheet |
@@ -25,7 +43,7 @@ Monday to Friday, 18:00-19:00 London time, after the NGX close. Skip NGX public 
 
 Folder on Yinka's computer: `C:\Users\odbal\MoloneyStreetRe\data\ngx` (approved for this project). The same folder holds the daily NGX exchange files (`NGX_DD_MM_YYYY.xlsx`), `ngx_companies.xlsx` and the `_cache/` used by the scanner; don't touch those. `scanner/scripts/ngx_composite_score.py` reads the three files below, so their columns and cell style must not change. One row per stock per day. Columns: **Date**, then the tab's columns in page order (Name, Symbol, ...), then **Exchange** (left blank, as in recent rows). Cells keep the page text exactly: `NGN 79.40`, `16x`, `Upgrade to Pro+`.
 
-## Steps
+## Manual steps (fallback only; the Blob download in step 3 opens a Save dialog someone must click)
 1. Open the screener, set the country to NG, and confirm the stock count (about 141).
 2. For each tab (Valuation, Technical, Financials):
    - Click the tab and wait for the table to load.
