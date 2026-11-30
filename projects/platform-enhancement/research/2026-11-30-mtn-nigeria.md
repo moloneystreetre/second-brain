@@ -21,7 +21,7 @@
 # MTN Nigeria: big profits, thin equity. What's going on?
 **The MoloneyStreetRe · Street Research · 30 Nov 2026**
 
-### The short version
+### Key Takeaways
 - MTN Nigeria made about ₦1.53 trillion in profit over the last twelve months, and about half of every naira of sales turned into operating profit (EBITDA).
 - The share price has gone almost nowhere this year: up about 2% since February, and down about 6% in the last month.
 - One number looks strange at first: the shares trade at nearly 20 times book value. That's not because the shares are wild. It's because the equity in the books is still small after the tough devaluation years.

@@ -42,7 +42,7 @@ If a figure is missing, write `[NUMBER: what is needed]`. Never fill a number fr
 Write it in this order. Full note: 600-900 words for one stock, up to 1,200 for a sector or comparison.
 
 1. **Title:** plain and curious, not hype. E.g. "MTN Nigeria: big profits, thin equity. What's going on?" Under it: "The MoloneyStreetRe · Street Research · DD Mon YYYY".
-2. **The short version** (3 bullet points, about 60 words): what the note finds, in words a beginner gets. This is the free part.
+2. **Key Takeaways** (heading always "Key Takeaways"; 3 bullet points, about 60 words): what the note finds, in words a beginner gets. This is the free part.
 3. **What the company does and how it makes money** (2-3 sentences).
 4. **The numbers, in plain words:** 4-6 key figures, each with what it means. Spell out jargon the first time: "Price to Earnings (P/E) of 11.5 times: you pay about ₦11.50 for every ₦1 of yearly profit." Compare with peers or the stock's own history where it helps.
 5. **The price story:** how the price has moved (1 month, 3 months, since February), where it sits against its 50- and 200-day averages, in neutral words ("trading below its 200-day average"), never "oversold, buy".
