@@ -366,6 +366,50 @@ def summary(cap: dict, day: dt.date) -> tuple[str, list[str]]:
     return text, flags
 
 
+# ── upload to the server ─────────────────────────────────────────────────────
+
+MSRE_DIR = Path(r"C:\Users\odbal\MoloneyStreetRe")
+PYTHON = Path(sys.executable)
+SSH_KEY = Path.home() / ".ssh" / "id_ed25519_vps"
+OPENSSH = Path(r"C:\Windows\System32\OpenSSH")   # full path: Task Scheduler has a minimal PATH
+VPS = "msre@moloneystreetre.com"
+VPS_DIR = "/home/msre/MoloneyStreetRe/data/ngx"
+FILES = ["ngx_valuation.xlsx", "ngx_technical.xlsx", "ngx_financials.xlsx"]
+
+
+def upload() -> str:
+    """Send the three master files to the server, the way the old office-PC task did (scp with the
+    VPS key), but each to a temporary name first and then moved into place, so the server never
+    reads a half-copied file. tools/screener_files.py (MoloneyStreetRe repo) checks them first:
+    a damaged history file is never sent (22 Oct 2026: a Date column was overwritten)."""
+    chk = subprocess.run([str(PYTHON), str(MSRE_DIR / "tools" / "screener_files.py"), str(MASTER_DIR)],
+                         cwd=MSRE_DIR, capture_output=True, text=True, timeout=300)
+    if chk.returncode != 0:
+        raise RuntimeError("file check refused the upload: " + (chk.stdout + chk.stderr).strip()[-500:])
+    ssh_opts = ["-i", str(SSH_KEY), "-o", "BatchMode=yes", "-o", "ConnectTimeout=30"]
+    moves = []
+    for name in FILES:
+        tmp = f"{VPS_DIR}/{name[:-5]}.upload-tmp.xlsx"
+        r = subprocess.run([str(OPENSSH / "scp.exe"), "-q", *ssh_opts, str(MASTER_DIR / name), f"{VPS}:{tmp}"],
+                           capture_output=True, text=True, timeout=600)
+        if r.returncode != 0:
+            raise RuntimeError(f"upload of {name} failed: {(r.stderr or r.stdout).strip()[-300:]}")
+        moves.append(f"mv -f '{tmp}' '{VPS_DIR}/{name}'")
+    r = subprocess.run([str(OPENSSH / "ssh.exe"), *ssh_opts, VPS, " && ".join(moves)], capture_output=True, text=True, timeout=120)
+    if r.returncode != 0:
+        raise RuntimeError(f"moving the uploaded files into place failed: {(r.stderr or r.stdout).strip()[-300:]}")
+    log("uploaded the three files to the server")
+    return f"Uploaded to the server at {dt.datetime.now():%H:%M}."
+
+
+def try_upload(st: dict) -> tuple[str, str]:
+    try:
+        return "done", upload()
+    except Exception as e:
+        log(f"upload failed: {e}")
+        return "upload-failed", f"Saved on the computer, but NOT uploaded to the server: {e}"
+
+
 # ── main ────────────────────────────────────────────────────────────────────
 
 def excel_open(day: dt.date) -> list[str]:
@@ -380,6 +424,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--now", action="store_true", help="run now, whatever the time or status")
     ap.add_argument("--dry-run", action="store_true", help="read and check, write nothing to the master files")
+    ap.add_argument("--no-upload", action="store_true", help="save on this computer only, don't send to the server")
     a = ap.parse_args()
 
     now = dt.datetime.now()
@@ -394,6 +439,19 @@ def main() -> int:
     st = read_status()
     if st.get("date") != day.isoformat():
         st = {"date": day.isoformat(), "tries": 0}
+    elif st.get("state") == "upload-failed" and not a.dry_run:
+        # today's rows are already in the files: only the upload is left to do
+        st["tries"] = st.get("tries", 0) + 1
+        log(f"retrying the upload for {day}")
+        state, msg = try_upload(st)
+        text = (OUT / f"{day.isoformat()}-summary.txt").read_text(encoding="utf-8").strip()
+        message = text.split("\nUploaded")[0].split("\nSaved on the computer")[0] + "\n" + msg
+        (OUT / f"{day.isoformat()}-summary.txt").write_text(message + "\n", encoding="utf-8")
+        st.update(state=state, message=message, finished=dt.datetime.now().isoformat(timespec="seconds"))
+        write_status(st)
+        with open(OUT / f"{day.isoformat()}.log", "a", encoding="utf-8") as f:
+            f.write("\n".join(LOG_LINES) + "\n\n")
+        return 0 if state == "done" else 1
     if not a.dry_run:
         st.update(state="running", tries=st.get("tries", 0) + 1, started=now.isoformat(timespec="seconds"))
         write_status(st)
@@ -426,6 +484,9 @@ def main() -> int:
                     state, message = "stopped", "STOPPED, nothing written: " + "; ".join(errs)
                 else:
                     state, message = "done", text
+                    if not a.no_upload:
+                        state, msg = try_upload(st)
+                        message += "\n" + msg
             log(message)
     except Exception as e:
         message = f"failed: {e}"
@@ -437,7 +498,7 @@ def main() -> int:
     if not a.dry_run:
         st.update(state=state, message=message, finished=dt.datetime.now().isoformat(timespec="seconds"))
         write_status(st)
-        if state == "done":
+        if state in ("done", "upload-failed"):
             (OUT / f"{day.isoformat()}-summary.txt").write_text(message + "\n", encoding="utf-8")
     return 0 if state in ("done", "dry-run ok") else 1
 

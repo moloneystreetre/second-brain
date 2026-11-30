@@ -19,7 +19,7 @@ A script on Yinka's computer does the whole extract with no clicks and no Save d
 
 ## When Yinka asks for the extract (button or words)
 1. Read `_extract\status.json` in the data folder (folder access, already approved).
-2. **done** today: post `_extract\YYYY-MM-DD-summary.txt`, plus anything worth flagging.
+2. **done** today: post `_extract\YYYY-MM-DD-summary.txt` (it ends with the upload time), plus anything worth flagging. **upload-failed**: the data is saved on the computer but not on the server; say so, and create the request file (step 4) to retry, or ask Yinka to upload in Admin → NGX Screener before 18:00 London (winter).
 3. **running**: say so and check again in a few minutes.
 4. **failed**, not run yet, or Yinka wants another go: create an empty file `_extract\run_extract.request`. The task picks it up at its next start (every 10 minutes, 17:00 to 21:30 on weekdays). Check `status.json` again after ~10 minutes and report.
 5. **stopped** (a quality check failed: columns changed, row count, duplicate date): don't force it. Tell Yinka exactly which check failed.
