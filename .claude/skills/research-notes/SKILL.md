@@ -53,6 +53,22 @@ Write it in this order. Full note: 600-900 words for one stock, up to 1,200 for 
 ### Teaser for social
 After the note, write a short teaser set that the daily or weekend posting can use: Instagram/Facebook caption (60-100 words, hook first line), LinkedIn (100-150 words, analytical), X (under 280 characters), and WhatsApp Channel (3-4 lines). Each ends with the link and the disclaimer. Card text for `tools/make_card.py` if Yinka wants a card: label STREET RESEARCH, title, 2-4 sentence summary.
 
+### Publish pack (LinkedIn, Facebook, blogs)
+Once the note is written and checked, turn it into ready-to-post formats (Yinka, 30 Nov 2026):
+```
+python3 tools/research_publish_pack.py NOTE.md OUT_DIR --description "about 150 characters" --tags "NGX,NigerianStocks,<TICKER>,MSReAnalytics,Investing" [--url FINAL_PAGE_URL]
+```
+OUT_DIR is the note's own folder: `projects/platform-enhancement/research/YYYY-MM-DD-<slug>/`. It publishes only the `## Note` section (never the internal header) and refuses to run if the note mentions a data file or another platform. It writes:
+| File | Use it for |
+|---|---|
+| `blog.html` | Our website or any blog that takes HTML. Has the title, meta description, social preview tags and article schema, in house colours. Open it in a browser and copy the article into a LinkedIn article or a blog editor: headings and bold paste across. |
+| `blog.md` | WordPress, Ghost, Substack, Medium: Markdown with front matter (title, description, date, tags). |
+| `linkedin-article.txt` | LinkedIn article (Write article): title on the first line, headings on their own lines. |
+| `linkedin-post.txt` | The short LinkedIn feed post that points to the article or the site. |
+| `facebook-post.txt` | The full note as one Facebook post: plain text, emoji headings, • bullets (Facebook shows no bold or headings). |
+| `facebook-short.txt` | The short Facebook caption. |
+Write the meta description yourself (under 160 characters, the hook in plain words). Pass `--url` only once the page's real address is known. Copy the whole folder to OneDrive `research\` with the note.
+
 ---
 
 ## Mode B: Platform update note
@@ -107,7 +123,8 @@ Mark the file **Compliance: PASS** or list what needs Yinka's eye.
 5. Save:
    - Research notes: `projects/platform-enhancement/research/YYYY-MM-DD-<slug>.md`
    - Platform update notes: `projects/platform-enhancement/updates/YYYY-MM-DD-<slug>.md` (+ the changelog line)
-   - Copy to OneDrive `C:\Users\odbal\OneDrive\PA MoloneyStreetRe\research\` (Yinka looks there).
+   - Research notes also get the publish pack (above) in `research/YYYY-MM-DD-<slug>/`.
+   - Copy the note and its pack folder to OneDrive `C:\Users\odbal\OneDrive\PA MoloneyStreetRe\research\` (Yinka looks there).
 6. Send Yinka the note and the teaser in one message, then an **Approve / Change something** decision card (`.claude/rules/approvals.md`). Recommend Approve only if compliance passed.
 7. After approval: Yinka publishes the note on the site (Claude has no access to publish it). Social teasers are scheduled through Metricool like the daily posts (LinkedIn on the Analytics profile only), at a time that doesn't clash with the 19:00 market posts or the 11:00 voiced reel. Notify Yinka when it's done.
 
