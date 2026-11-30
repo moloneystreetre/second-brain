@@ -78,14 +78,14 @@ Small fixes (typos, a bug fix nobody saw) only get a changelog line, not an anno
 - For anything Yinka will read aloud (a reel or video from the note), follow `references/examples/yinka-script-style.md`.
 
 ## No other platforms or businesses, anywhere (Yinka, 30 Nov 2026)
-Never name another platform, data provider, website or business (e.g. "investing.com", "NGX screener", news or research sites) in **any** write-up, note, teaser, card, file or message, internal records included. Every figure is MoloneyStreetRe's own: write "MSRe data" or "NGX market data". In the internal Source figures list, cite our own files only, e.g. "MSRe data, master file ngx_valuation.xlsx (30/11/2026)", never where the master files are pulled from. We promote The MoloneyStreetRe, not anyone else.
+Never name another platform, data provider, website or business (e.g. "investing.com", "NGX screener", news or research sites) in **any** write-up, note, teaser, card, file or message, internal records included. Every figure is MoloneyStreetRe's own: write "MSRe data" or "NGX market data". In the Source figures list, write only "MSRe data" or "NGX market data" plus the date, e.g. "MSRe data, 30/11/2026". No file names, tabs or tools (no "master file ngx_technical.xlsx"), and never where our data comes from. We promote The MoloneyStreetRe, not anyone else.
 
 ## Sources (public text)
 Follow "Sources in public content" in `.claude/rules/public-content.md`:
 - NGX information (prices, moves, market cap, filings, corporate actions) is stated as NGX market data or our MSRe data. No source names, no source logos.
 - Never name other research, news or data sites in the note or the posts.
 - A non-NGX fact (macro, a merger report): leave it out if you can. If it's essential, state it plainly without the outlet and flag it to Yinka in the drafts message.
-- Every figure is traced in the internal **Source figures** list at the top of the file, citing our own MSRe master files. It is never published.
+- Every figure is traced in the internal **Source figures** list at the top of the file, as "MSRe data, DD/MM/YYYY" (no file names). It is never published.
 
 ## Compliance check (must pass before showing Yinka)
 MoloneyStreetRe is not authorised by the FCA (UK) or SEC Nigeria, so everything is research and education only.
@@ -96,7 +96,7 @@ MoloneyStreetRe is not authorised by the FCA (UK) or SEC Nigeria, so everything 
 - Footer disclaimer in the note and in every teaser: "Research and education, not personal advice."
 - No promotion of brokers, apps, crypto or schemes.
 - No figure without a source in the Source figures list.
-- No other platform or business named anywhere in the file, the note or the teasers (search the draft for ".com", "screener" and outlet names before showing Yinka).
+- No other platform or business named anywhere in the file, the note or the teasers and no internal file names (search the draft for ".com", "screener", ".xlsx", "master file" and outlet names before showing Yinka).
 Mark the file **Compliance: PASS** or list what needs Yinka's eye.
 
 ## Steps
@@ -117,7 +117,7 @@ Mark the file **Compliance: PASS** or list what needs Yinka's eye.
 **Mode:** Research note / Platform update note
 **Subject:** <symbols, sector or feature>
 **Data as of:** DD/MM/YYYY
-**Source figures:** (each figure + our file it came from, e.g. "MSRe data, ngx_valuation.xlsx (DD/MM/YYYY)"; internal only; never name an outside platform)
+**Source figures:** (each figure + "MSRe data, DD/MM/YYYY"; no file names, no outside platforms)
 **Compliance:** PASS / notes
 **Flags for Yinka:** (non-NGX facts, mismatches, anything to check)
 

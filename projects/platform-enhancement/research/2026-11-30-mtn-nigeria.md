@@ -3,18 +3,18 @@
 **Subject:** MTNN (peer check: AIRTELAFRI)
 **Data as of:** 30/11/2026 (MTNN), 27/11/2026 (AIRTELAFRI)
 **Source figures (internal only, never published):**
-- Price ₦796.50, 50-day average ₦838.47, 200-day average ₦785.32, 13.0% below 52-week high: MSRe data, master file ngx_technical.xlsx (30/11/2026)
-- Price history: ₦837.00 (23/11), ₦850.00 (30/10), ₦807.00 (31/08), ₦779.70 (16/02/2026): MSRe data, same master file, earlier rows
-- Market cap ₦16.69T, P/E 11.5x, P/B 19.8x, FCF yield 11.7%, EV/EBITDA 6.1x: MSRe data, master file ngx_valuation.xlsx (30/11/2026)
-- Sales ₦6.09T, EBITDA ₦3.07T, net profit ₦1.53T, cash from operations ₦3.07T, FCF ₦1.95T, EPS ₦72.86, debt ₦2.79T, net debt ₦2.08T, equity ₦843.91B, book value/share ₦40.27: MSRe data, master file ngx_financials.xlsx (30/11/2026). Trailing twelve months.
-- Worked out by us: EBITDA margin 50% (3.07/6.09), net margin 25% (1.53/6.09), net debt to EBITDA 0.7x (2.08/3.07), debt to equity 3.3x (2.79/0.84), price ÷ EPS = 10.9x (our data file shows 11.5x, likely a timing difference in the EPS).
-- Airtel Africa P/E 16.9x, P/B 4x, FCF yield 19.4%: MSRe data, master file ngx_valuation.xlsx (27/11/2026).
+- Price ₦796.50, 50-day average ₦838.47, 200-day average ₦785.32, 13.0% below 52-week high: MSRe data, 30/11/2026
+- Price history: ₦837.00 (23/11), ₦850.00 (30/10), ₦807.00 (31/08), ₦779.70 (16/02/2026): MSRe data, earlier days
+- Market cap ₦16.69T, P/E 11.5x, P/B 19.8x, FCF yield 11.7%, EV/EBITDA 6.1x: MSRe data, 30/11/2026
+- Sales ₦6.09T, EBITDA ₦3.07T, net profit ₦1.53T, cash from operations ₦3.07T, FCF ₦1.95T, EPS ₦72.86, debt ₦2.79T, net debt ₦2.08T, equity ₦843.91B, book value/share ₦40.27: MSRe data, 30/11/2026. Trailing twelve months.
+- Worked out by us: EBITDA margin 50% (3.07/6.09), net margin 25% (1.53/6.09), net debt to EBITDA 0.7x (2.08/3.07), debt to equity 3.3x (2.79/0.84), price ÷ EPS = 10.9x (MSRe data shows 11.5x, likely a timing difference in the EPS).
+- Airtel Africa P/E 16.9x, P/B 4x, FCF yield 19.4%: MSRe data, 27/11/2026.
 **Compliance:** PASS (no buy/sell/hold, no target, every positive paired with a risk, both disclaimers in the note and every teaser)
 **Flags for Yinka:**
 1. The reason equity is thin (losses in the 2023-24 naira devaluation years wiped out equity, now rebuilding) comes from MTN's own results filed on the NGX, so it's fine to state, but check you're happy with the wording.
 2. Not included: MTN's MSRe score and tier from today.html (I didn't read the page for this sample). Add a line in "The numbers" if you want the platform score up front.
 3. Airtel Africa's price history in our files only starts on 25/11/2026, so it's used for valuation only.
-4. P/E: our data file says 11.5x, price ÷ EPS gives 10.9x. The note says "about 11 times".
+4. P/E: MSRe data says 11.5x, price ÷ EPS gives 10.9x. The note says "about 11 times".
 
 ## Note
 
