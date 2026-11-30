@@ -10,7 +10,7 @@ Two write-ups, one skill. Both feed the platform and subscriber growth (1,000 by
 | Mode | Yinka says | Output |
 |---|---|---|
 | **A. Research note** | "research note on MTNN", "write up the banks", "summarise this research" (with a paste, PDF or link) | A Street Research note for the platform, plus a teaser for social |
-| **B. Platform update note** | "write up the platform update", "what's new note", "release notes for the new screener" | A What's New note for the site, a subscriber announcement and a short social announcement |
+| **B. Platform update note** | "write up the platform update", "what's new note", "release notes for the new stock page" | A What's New note for the site, a subscriber announcement and a short social announcement |
 
 If the ask could be either, it's a research note when it's about the market and a platform update note when it's about the site.
 
@@ -25,17 +25,17 @@ If the ask could be either, it's a research note when it's about the market and 
    python3 tools/ngx_stock_snapshot.py MASTER_DIR MTNN [AIRTELAFRI ...] [--date YYYY-MM-DD] [--json OUT.json]
    ```
    MASTER_DIR is `C:\Users\odbal\MoloneyStreetRe\data\ngx` on Yinka's PC (stage the three files, or run it there), or the latest `/mnt/project-files/data-extract/YYYY-MM-DD/` copy. It prints price, price history (1 week, 1 month, 3 months, since February), valuation and financials, plus a comparison table when there is more than one symbol. Read-only.
-3. **Tonight's platform view:** https://moloneystreetre.com/today.html (read it in the browser; curl is blocked) for the stock's score, tier and any tier change. The platform's own scores are the headline; screener figures back them up.
+3. **Tonight's platform view:** https://moloneystreetre.com/today.html (read it in the browser; curl is blocked) for the stock's score, tier and any tier change. The platform's own scores are the headline; the master-file figures back them up.
 4. **Research Yinka shares** (annual report, results, a filing, an article, his own notes): summarise it in our words. Never copy whole paragraphs.
 5. **NGX filings and corporate actions** (results dates, dividends, AGMs, rights issues) when they matter to the note.
 
 If a figure is missing, write `[NUMBER: what is needed]`. Never fill a number from memory.
 
 ### Data watch-outs
-- Columns behind the screener paywall come through as 0 or "Upgrade to Pro+". The tool shows them as n/a: leave them out, never report a zero.
+- Columns our data source keeps behind a paywall come through as 0 or "Upgrade to Pro+". The tool shows them as n/a: leave them out, never report a zero.
 - Banks don't report EBITDA, and their "free cash flow" swings with customer deposits. Use P/E, P/B, net profit, EPS and book value per share for banks instead.
-- "Change from 52wk Low" is stored with an odd sign in the screener. Check the 52-week range against the price history before quoting it, or leave it out.
-- The screener's Buy/Sell signal columns are never used in public text (the tool leaves them out on purpose).
+- "Change from 52wk Low" is stored with an odd sign in the master file. Check the 52-week range against the price history before quoting it, or leave it out.
+- The Buy/Sell signal columns in the technical file are never used in public text (the tool leaves them out on purpose).
 - If a stock's data date is older than the others (it missed a day's extract), say "as of DD/MM/YYYY" for that stock.
 
 ### Structure (Street Research note)
@@ -77,12 +77,15 @@ Small fixes (typos, a bug fix nobody saw) only get a changelog line, not an anno
 - British English. Dates in text as "30 Nov 2026"; dates in data as dd/mm/yyyy.
 - For anything Yinka will read aloud (a reel or video from the note), follow `references/examples/yinka-script-style.md`.
 
+## No other platforms or businesses, anywhere (Yinka, 30 Nov 2026)
+Never name another platform, data provider, website or business (e.g. "investing.com", "NGX screener", news or research sites) in **any** write-up, note, teaser, card, file or message, internal records included. Every figure is MoloneyStreetRe's own: write "MSRe data" or "NGX market data". In the internal Source figures list, cite our own files only, e.g. "MSRe data, master file ngx_valuation.xlsx (30/11/2026)", never where the master files are pulled from. We promote The MoloneyStreetRe, not anyone else.
+
 ## Sources (public text)
 Follow "Sources in public content" in `.claude/rules/public-content.md`:
 - NGX information (prices, moves, market cap, filings, corporate actions) is stated as NGX market data or our MSRe data. No source names, no source logos.
 - Never name other research, news or data sites in the note or the posts.
 - A non-NGX fact (macro, a merger report): leave it out if you can. If it's essential, state it plainly without the outlet and flag it to Yinka in the drafts message.
-- Every figure's real source goes in the internal **Source figures** list at the top of the file. It is never published.
+- Every figure is traced in the internal **Source figures** list at the top of the file, citing our own MSRe master files. It is never published.
 
 ## Compliance check (must pass before showing Yinka)
 MoloneyStreetRe is not authorised by the FCA (UK) or SEC Nigeria, so everything is research and education only.
@@ -93,6 +96,7 @@ MoloneyStreetRe is not authorised by the FCA (UK) or SEC Nigeria, so everything 
 - Footer disclaimer in the note and in every teaser: "Research and education, not personal advice."
 - No promotion of brokers, apps, crypto or schemes.
 - No figure without a source in the Source figures list.
+- No other platform or business named anywhere in the file, the note or the teasers (search the draft for ".com", "screener" and outlet names before showing Yinka).
 Mark the file **Compliance: PASS** or list what needs Yinka's eye.
 
 ## Steps
@@ -113,7 +117,7 @@ Mark the file **Compliance: PASS** or list what needs Yinka's eye.
 **Mode:** Research note / Platform update note
 **Subject:** <symbols, sector or feature>
 **Data as of:** DD/MM/YYYY
-**Source figures:** (each figure + its real source; internal only)
+**Source figures:** (each figure + our file it came from, e.g. "MSRe data, ngx_valuation.xlsx (DD/MM/YYYY)"; internal only; never name an outside platform)
 **Compliance:** PASS / notes
 **Flags for Yinka:** (non-NGX facts, mismatches, anything to check)
 
