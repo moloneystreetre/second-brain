@@ -11,7 +11,7 @@
 - If the information is available on the NGX (prices, % moves, market cap, index moves, market-wide gains or losses, filings, corporate actions), do **not** name the source and do **not** show its logo. State it as NGX market data or our own MSRe data, e.g. "The NGX bounced back after four losing days."
 - Never name or show logos of other research, news or data sites (Nairametrics, investing.com, BusinessDay and so on) in cards, captions, scripts, replies or WhatsApp. We promote our own brand, not competitors.
 - If a fact is not available on the NGX (e.g. a merger report or macro news), prefer leaving it out. If it is essential, say it plainly without naming the outlet, and flag it to Yinka in the drafts message.
-- Keep the real source of every figure in the internal **Source figures** record so it stays traceable.
+- Keep every figure traceable in the internal **Source figures** record, written as "MSRe data, DD/MM/YYYY" (see the 30 Nov rule below).
 
 ## Brand name style (Yinka, 28 Nov 2026)
 Always write the brand as **The MoloneyStreetRe** (capital T, this exact casing), in captions, cards, reels, thumbnails and scripts. Never all caps ("THE MOLONEYSTREETRE") and never lower-case "the". Tools card_to_reel.py and lesson_reel.py use this form; series labels in reel specs too (e.g. "The MoloneyStreetRe · FRESHMAN").
