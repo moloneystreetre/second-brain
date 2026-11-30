@@ -86,7 +86,7 @@ def show(col, v):
     if isinstance(v, str) and to_number(v) == 0:
         return "n/a"  # e.g. banks show "NGN 0" EBITDA: not reported, not a real zero
     if isinstance(v, (int, float)):
-        if v == 0 and col not in ("RSI (14d)",):
+        if v == 0:
             return "n/a"
         if col in PERCENT_COLS:
             return f"{v * 100:.1f}%" if abs(v) <= 5 else f"{v:.1f}%"
