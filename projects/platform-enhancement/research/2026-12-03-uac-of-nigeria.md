@@ -78,7 +78,7 @@ Full data and nightly scores at moloneystreetre.com.
 ### Instagram / Facebook
 Profits up 307%. Price down 17% in a month. 🤔
 
-UAC of Nigeria fell 9.9% on Tuesday and bounced 3.5% today to ₦151. Nine-month revenue more than tripled after it bought a big juice and dairy business.
+UAC of Nigeria fell 9.9% on Wednesday and bounced 3.5% on Thursday to ₦151. Nine-month revenue more than tripled after it bought a big juice and dairy business.
 
 So what's going on? Debt and interest costs grew with the deal, third-quarter profit was thin, and the shares don't trade much, so prices can swing hard.
 
@@ -88,7 +88,7 @@ Research and education, not personal advice. Past performance is not a reliable 
 #NGX #NigerianStocks #UACN #MSReAnalytics #Investing
 
 ### LinkedIn
-UAC of Nigeria (UACN) closed at ₦151 today after a 9.9% fall on 2 Dec. It's down 16.6% on the month and 24.5% below its May high (MSRe data).
+UAC of Nigeria (UACN) closed at ₦151 on 3 Dec after a 9.9% fall on 2 Dec. It's down 16.6% on the month and 24.5% below its May high (MSRe data).
 
 The 9M 2026 numbers show a transformed group. Revenue rose 227.7% to ₦523.0bn and profit after tax 307% to ₦21.9bn, driven by the consolidation of CHI Limited (Chivita, Hollandia). Operating margin improved to 11.4% from 8.4%.
 
@@ -100,7 +100,7 @@ Research and education, not personal advice. Past performance is not a reliable 
 #NGX #NigerianStocks #UACN #MSReAnalytics #Investing
 
 ### X
-UAC of Nigeria: 9M profit +307%, revenue tripled after the juice & dairy deal. But the price is -16.6% in a month after a 9.9% drop on Tuesday. Debt, interest costs and thin trading explain a lot 👉 moloneystreetre.com
+UAC of Nigeria: 9M profit +307%, revenue tripled after the juice & dairy deal. But the price is -16.6% in a month after a 9.9% drop on Wednesday. Debt, interest costs and thin trading explain a lot 👉 moloneystreetre.com
 Research and education, not advice. #NGX #UACN
 
 ### WhatsApp Channel
@@ -112,4 +112,4 @@ Research and education, not personal advice.
 ### Card text (optional)
 STREET RESEARCH
 UAC of Nigeria: profits up, price down. Why?
-Nine-month profit rose 307% after UAC bought a big juice and dairy business. But debt and interest costs grew too, and the shares fell 9.9% on Tuesday in thin trading.
+Nine-month profit rose 307% after UAC bought a big juice and dairy business. But debt and interest costs grew too, and the shares fell 9.9% on Wednesday in thin trading.
