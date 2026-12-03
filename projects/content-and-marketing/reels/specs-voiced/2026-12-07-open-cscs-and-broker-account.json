@@ -1,0 +1,41 @@
+{
+ "title": "How to open your CSCS and broker account",
+ "scenes": [
+  {
+   "head": "Ready to buy your first NGX share?",
+   "body": "First, you need two accounts",
+   "line": "Come sit down a minute for a quick money talk. You want to buy your first share on the Nigerian Exchange. Good. But before anything, you need two things: a stockbroker, and a Central Securities Clearing System account, the CSCS.",
+   "img": "A young Nigerian man in a Lagos cafe looking at a stock market app on his phone with curiosity, warm afternoon light"
+  },
+  {
+   "head": "Step 1: pick a registered broker",
+   "body": "Check them on the SEC Nigeria website",
+   "line": "Step one. Choose a stockbroker. The broker places your buy and sell orders on the exchange. Before you give anybody your money, check that they are registered with the Securities and Exchange Commission, on the SEC Nigeria website.",
+   "img": "A Nigerian woman checking a website on her laptop at a kitchen table, careful and focused, notebook beside her"
+  },
+  {
+   "head": "Step 2: get your papers ready",
+   "body": "BVN, valid ID, proof of address, bank details, photo",
+   "line": "Step two. Get your documents ready. Your Bank Verification Number, a valid ID, a recent utility bill or proof of address, your bank account details, and a passport photograph. Many brokers now take all of this online.",
+   "img": "Neatly arranged documents, a passport photo and a smartphone on a wooden desk in a Nigerian home, soft daylight"
+  },
+  {
+   "head": "Step 3: the broker opens your CSCS",
+   "body": "You get a CHN: your Clearing House Number",
+   "line": "Step three. Your broker opens the CSCS account for you. You will get a Clearing House Number, your CHN. That is where your shares live, in your own name, not in the broker's name.",
+   "img": "A friendly Nigerian stockbroker in an office handing over printed account details to a smiling client"
+  },
+  {
+   "head": "Step 4: fund and start small",
+   "body": "Learn the fees before your first buy",
+   "line": "Step four. Fund your trading account and start small. Patience now! Ask your broker for the full list of fees first, so you know what each trade really costs you.",
+   "img": "Hands holding a phone showing a bank transfer screen, a Lagos street softly blurred in the background"
+  },
+  {
+   "head": "Know the stock before you buy the story.",
+   "body": "One plain-English money lesson every weekday at moloneystreetre.com",
+   "line": "One simple money lesson every weekday on moloneystreetre.com. Know the stock before you buy the story. See you on Moloney Street.",
+   "img": "A smiling Nigerian woman closing a laptop at a bright home desk in the evening, a cup of tea beside her, calm and satisfied"
+  }
+ ]
+}
