@@ -70,6 +70,19 @@ OUT_DIR is the note's own folder: `projects/platform-enhancement/research/YYYY-M
 | `facebook-short.txt` | The short Facebook caption. |
 Write the meta description yourself (under 160 characters, the hook in plain words). Pass `--url` only once the page's real address is known. Copy the whole folder to OneDrive `research\` with the note.
 
+### Publish to the blog (Yinka, 3 Dec 2026)
+Approved research notes go on the public blog at **moloneystreetre.com/blog/** (free to read, no login; Yinka chose "whole article free"). Every note gets a short, readable link, picked before the publish pack so `--url` and the teasers can use it: `https://moloneystreetre.com/blog/<slug>/`, e.g. `uac-of-nigeria-profits-up-price-sliding` (lower-case words joined by `-`, 3-6 words, company name first).
+
+After Yinka approves the note, in the `moloneystreetre/moloneystreetreanalytics` repo:
+```
+git checkout -b update/blog-<slug> origin/main
+python tools/build_blog.py --import <pack>/blog.md --slug <slug> --ticker <TICKER>
+python tools/build_blog.py                                   # check it builds
+python tools/ci_checks.py --base origin/main --head HEAD     # after committing
+git push -u origin update/blog-<slug>
+```
+The first commit's subject is the name Yinka sees in Admin, e.g. "Blog: UAC of Nigeria, profits up fourfold". Then tell Yinka with a one-tap card: tick it in **Admin → Previews → Updates**, **Preview selected**, check `/admin/preview/blog/<slug>/`, **Approve & deploy**. Once it's live, the teasers link to the article. A blog-only update rebuilds just the blog, so it's live within a minute or two of deploying. To fix or take down an article, change or delete its file in `content/blog/` the same way.
+
 ---
 
 ## Mode B: Platform update note
@@ -127,7 +140,7 @@ Mark the file **Compliance: PASS** or list what needs Yinka's eye.
    - Research notes also get the publish pack (above) in `research/YYYY-MM-DD-<slug>/`.
    - Copy the note and its pack folder to OneDrive `C:\Users\odbal\OneDrive\PA MoloneyStreetRe\research\` (Yinka looks there).
 6. Send Yinka the note and the teaser in one message, then an **Approve / Change something** decision card (`.claude/rules/approvals.md`). Recommend Approve only if compliance passed.
-7. After approval: Yinka publishes the note on the site (Claude has no access to publish it). Social teasers are scheduled through Metricool like the daily posts (LinkedIn on the Analytics profile only), at a time that doesn't clash with the 19:00 market posts or the 11:00 voiced reel. Notify Yinka when it's done.
+7. After approval: put the note on the blog as its own site update (see "Publish to the blog") and send Yinka the Admin preview step as a card; Yinka's Approve & deploy publishes it. Social teasers are scheduled through Metricool like the daily posts (LinkedIn on the Analytics profile only), at a time that doesn't clash with the 19:00 market posts or the 11:00 voiced reel. Notify Yinka when it's done.
 
 ## Output format
 ```markdown
