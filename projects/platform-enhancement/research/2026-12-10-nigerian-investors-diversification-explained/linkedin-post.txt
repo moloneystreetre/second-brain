@@ -1,8 +1,8 @@
-Between 16 Feb and 30 Nov 2026, NGX price moves ranged from +65.7% (Dangote Cement) to -39.7% (International Breweries). Even within banks, the spread ran from FCMB at +14.7% to UBA at -21.3% (MSRe data).
+From 16 Feb to 10 Dec 2026, NGX price moves ranged from +109% (First HoldCo) to -43% (International Breweries). Leadership rotated hard: First HoldCo rose 185% in Q3 and has fallen 36% since; NGX Group rose 43.5% in Q1 and fell 30.6% in Q2 (MSRe data).
 
-An illustration: ₦100,000 in each of eight names from eight sectors became about ₦848,000 from ₦800,000 (+6.0%, price only). Strip out the best performer and the rest were down about 2.5%. That is the case for diversification in one line: you rarely know in advance where the return will come from.
+Two numbers from our data make the case for spreading risk. First, daily-return correlation among seven large banks averaged 0.23, against 0.07 between those banks and seven non-banks. Five banks are closer to one bet than five. Second, an illustrative ₦800,000 split across eight sectors peaked at +10.7% in September and stands at +2.2% today (price only). Without its best performer it would be down 4.5%.
 
-Our new Street Research note looks at diversification from a Nigerian investor's angle: across sectors, across asset types (this month's FGN Savings Bond pays 14.905% for 3 years) and across currencies.
+Our new Street Research note looks at diversification from a Nigerian investor's angle: across sectors, asset types (this month's FGN Savings Bond pays 14.905% for 3 years) and currencies.
 
 Read it here: moloneystreetre.com/blog/nigerian-investors-diversification-explained/
 
