@@ -54,6 +54,8 @@ Write it in this order. Full note: 600-900 words for one stock, up to 1,200 for 
 ### Teaser for social
 After the note, write a short teaser set that the daily or weekend posting can use: Instagram/Facebook caption (60-100 words, hook first line), LinkedIn (100-150 words, analytical), X (under 280 characters), and WhatsApp Channel (3-4 lines). Each ends with the link and the disclaimer. Card text for `tools/make_card.py` if Yinka wants a card: label STREET RESEARCH, title, 2-4 sentence summary.
 
+**YouTube Community post (Yinka, 10 Dec 2026):** every research note also gets a post for the Community tab of @moloneystreetre. Save it as `youtube-community-post.txt` in the note's pack folder: 80-150 words, hook first, the blog link, the disclaimer, plus an optional 4-option poll (a question about the reader's own habits, never "which stock will rise"). Make the image square, **1080 x 1080** (YouTube shows Community post images 1:1 and crops wider ones, so never use the 1200 x 630 blog share image; Yinka, 10 Dec 2026): `python3 tools/youtube_community_image.py <pack>/youtube-community-image.png --title "..." --date "DD Mon YYYY" --stat "+109%|what it is"` (up to three stats from the note). Neither Metricool nor vidIQ can publish Community posts (YouTube offers no way to post them by API), so Yinka pastes it in YouTube Studio (Create → Post, where it can be scheduled) at the same time as the teasers. Remind Yinka in the "done" message with the file link.
+
 ### Publish pack (LinkedIn, Facebook, blogs)
 Once the note is written and checked, turn it into ready-to-post formats (Yinka, 30 Nov 2026):
 ```
@@ -140,7 +142,7 @@ Mark the file **Compliance: PASS** or list what needs Yinka's eye.
    - Research notes also get the publish pack (above) in `research/YYYY-MM-DD-<slug>/`.
    - Copy the note and its pack folder to OneDrive `C:\Users\odbal\OneDrive\PA MoloneyStreetRe\research\` (Yinka looks there).
 6. Send Yinka the note and the teaser in one message, then an **Approve / Change something** decision card (`.claude/rules/approvals.md`). Recommend Approve only if compliance passed.
-7. After approval: put the note on the blog as its own site update (see "Publish to the blog") and send Yinka the Admin preview step as a card; Yinka's Approve & deploy publishes it. Social teasers are scheduled through Metricool like the daily posts (LinkedIn on the Analytics profile only), at a time that doesn't clash with the 19:00 market posts or the 11:00 voiced reel. Notify Yinka when it's done.
+7. After approval: put the note on the blog as its own site update (see "Publish to the blog") and send Yinka the Admin preview step as a card; Yinka's Approve & deploy publishes it. Social teasers are scheduled through Metricool like the daily posts (LinkedIn on the Analytics profile only), at a time that doesn't clash with the 19:00 market posts or the 11:00 voiced reel. The YouTube Community post is the one teaser Yinka posts by hand (see "YouTube Community post" above). Notify Yinka when it's done.
 
 ## Output format
 ```markdown
