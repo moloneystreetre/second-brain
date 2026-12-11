@@ -1,0 +1,41 @@
+{
+ "title": "E-dividend mandate: stop your dividends going missing",
+ "scenes": [
+  {
+   "head": "Where is your dividend?",
+   "body": "The company paid. Your account didn't get it.",
+   "line": "Come sit down a minute for a quick money talk. The company says it has paid dividends. Your friends got their alert. But you? Nothing. Where did your money go?",
+   "img": "A puzzled Nigerian man checking his phone banking app at home, evening light"
+  },
+  {
+   "head": "No more cheques",
+   "body": "Dividends now go straight to a bank account",
+   "line": "Dividends are no longer paid by cheque. They go straight into a bank account. So if the registrar does not have your correct bank details, your money simply sits there, waiting for you.",
+   "img": "An old paper envelope and cheque book on a wooden desk beside a modern smartphone, soft daylight"
+  },
+  {
+   "head": "The fix: e-dividend mandate",
+   "body": "Link your shares to your bank account",
+   "line": "The fix is called the e-dividend mandate. It is a simple form that links your shares to your bank account, so every dividend lands in your account automatically.",
+   "img": "A Nigerian woman filling in a form at a bright office desk with a pen, focused and calm"
+  },
+  {
+   "head": "What you need",
+   "body": "BVN, account number, CHN, valid ID",
+   "line": "You will need your Bank Verification Number, your account number, your Clearing House Number from the Central Securities Clearing System, and a valid ID. Your broker can help you with all of it.",
+   "img": "A Nigerian man at a bank counter handing over an ID card to a smiling teller, warm light"
+  },
+  {
+   "head": "Already missed some?",
+   "body": "Ask your registrar about unclaimed dividends",
+   "line": "And if you have missed dividends before, don't worry. Once your mandate is done, ask your registrar about any unclaimed dividends in your name. Small small, the bird builds its nest.",
+   "img": "A happy older Nigerian woman smiling at good news on her phone in a sunny courtyard"
+  },
+  {
+   "head": "Know the stock before you buy the story.",
+   "body": "One plain-English money lesson every weekday at moloneystreetre.com",
+   "line": "Do it once, and your dividends will find you every time. Know the stock before you buy the story. See you on Moloney Street.",
+   "img": "A smiling Nigerian woman closing a laptop at a bright home desk in the evening, a cup of tea beside her, calm and satisfied"
+  }
+ ]
+}
