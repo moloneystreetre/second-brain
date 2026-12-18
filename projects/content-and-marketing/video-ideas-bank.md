@@ -10,7 +10,7 @@ Formats: **V** = needs voice or talking head · **T** = works text/card-led or c
 |---|---|---|---|---|
 | 1 | Money you might already be owed: how to check for unclaimed dividends, step by step | Mon lesson / Freshman | T | Unclaimed-dividend reels hit 700k+ views | Used: voiced batch 2 (2026-11-30)
 | 2 | How to open a CSCS and broker account (from Nigeria) | Mon lesson / Freshman | T | How-tos outperform | Used: voiced batch 3 (2026-12-07)
-| 3 | How to invest in NGX stocks from the UK: accounts, FX, getting money back | Weekend long / Sophomore | V | Diaspora gap; the closest video got 14x |
+| 3 | How to invest in NGX stocks from the UK: accounts, FX, getting money back | Weekend long / Sophomore | V | Diaspora gap; the closest video got 14x | Used: long 2026-12-12-long-invest-ngx-from-uk
 | 4 | ₦100,000 in an NGX stock in 2015: what it's worth today in naira, in dollars, and after inflation | What-if / Junior | T | Devaluation twist got 562x | Used (illustrative version): long 2026-12-19-long-real-returns
 | 5 | Why a share price "doubling" can still lose you money (naira vs dollar returns) | Wed lesson / Junior | T | Same angle, explained simply | Used: voiced batch 2 (2026-12-04)
 | 6 | What is an IPO and how allotment works (when you don't get all the shares you applied for) | Tue lesson / Sophomore | T | IPO explainers were the biggest wave of 2026 | Used: voiced batch 2 (2026-12-02)
@@ -25,9 +25,11 @@ Formats: **V** = needs voice or talking head · **T** = works text/card-led or c
 | 15 | Foreign reserves up: what it means for stocks and the naira | Fri / Senior | V or T | Reserves short got 62x | Used: voiced batch 3 (2026-12-11)
 | 16 | Market cap vs share price: why a big price doesn't mean a big company | Mon lesson / Freshman | T | Beginner gap | Used: batch 1
 | 17 | The 6 types of NGX stocks (banks, industrials, consumer, oil and gas, telcos, insurance) | Mon lesson / Freshman | T | The "6 types" episode got 8.6x | Used: voiced batch 2 (2026-12-01)
-| 18 | How to read an NGX company's results in 5 numbers | Weekend long / Junior | V | Results season fit |
+| 18 | How to read an NGX company's results in 5 numbers | Weekend long / Junior | V | Results season fit | Used: long 2026-12-13-long-read-results-5-numbers
 | 19 | E-dividend mandate: stop dividends going missing | Tue lesson / Freshman | T | Pairs with idea #1 | Used: voiced batch 4 (2026-12-14)
 | 20 | "Breaking, explained" template: big NGX news within 24 hours (what happened, what it means, the main risk, where to read more) | Ad hoc | T or V | News explainers were the top outliers of 2026 |
 | 21 | Rumour Test: "Stocks always go up in December" | Thu Rumour Test | V | Seasonal | Used: voiced batch 4 (2026-12-17)
 | 22 | Year-end portfolio check-up in 5 questions | Fri / Freshman | V | Seasonal | Used: voiced batch 4 (2026-12-18)
 | 23 | Your 2027 NGX investing plan in 7 steps | Weekend long / Freshman | V | New-year planning | Used: long 2026-12-20-long-2027-investing-plan
+| 24 | Investment or Ponzi? 7 red flags before you send your money (festive bonus season) | Weekend long / Freshman | V | Scheme collapses keep hitting Nigerian savers; evergreen, shareable | Used: long 2026-12-27-long-ponzi-red-flags
+| 25 | Index funds, mutual funds, hedge funds and ETFs for NGX investors (inbox qbaZHZkadfg, 126x) | Weekend long / Freshman | V | 2.1m-view angle; ties to our ETF Centre | Used: long 2026-12-26-long-funds-explained
