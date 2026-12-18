@@ -9,11 +9,11 @@ Format: long-video "steez" format (visuals change every 2-4 s, kinetic text, who
 
 **CHAPTER 1 · HOOK (0:00-0:30)**
 
-Come sit down a minute for a quick money talk.
+Grab a seat my friend, let's have a minute for a quick money talk.
 
-Bayo wants to invest. He has 200,000 Naira from his Christmas money, and he doesn't want to pick one stock and pray. His friend says, "Buy a fund." His uncle says, "Mutual fund." His cousin in London says, "ETF, my brother, ETF." And somebody on WhatsApp is talking about a hedge fund.
+Bayo wants to invest. He has 200,000 Naira from his Christmas money, and he doesn't want to pick one stock and pray. His friend told him to "Buy a fund." But his uncle said, "Buy mutual fund." And his cousin in London says, "ETF, my bro, buy ETF." And somebody on WhatsApp is talking about a hedge fund.
 
-Fund, fund, fund. What is the difference? No big grammar. Just simplicity. By the end of this video, you go understand all four, and which one fits who.
+Fund, fund, fund. What is the difference? No big grammar. Just simplicity. By the end of this video, you will understand all four, and which one fits who.
 
 **CHAPTER 2 · FIRST, WHAT IS A FUND? (0:30-1:30)**
 
@@ -51,13 +51,13 @@ So what's the catch? The manager's work isn't free. Active funds usually charge 
 
 **CHAPTER 5 · HEDGE FUNDS: NOT FOR BAYO, YET (3:50-4:40)**
 
-Now, hedge funds. They sound exciting, abi?
+Now, hedge funds. They sound exciting, habi?
 
 A hedge fund is also a pot of money with a manager. However, the rules are much looser. They can borrow money to make bigger bets, bet that prices will fall, and use complicated contracts. Bigger risk, and sometimes bigger reward.
 
 They're mostly for very wealthy people and big institutions. The minimum entry is usually very high, your money can be locked in for a long time, and the fees are high. You'll rarely see one offered to everyday investors in Nigeria.
 
-So if somebody on WhatsApp is offering you "a hedge fund" that doubles your money in 30 days, that's not a hedge fund. That's a red flag. Run.
+So if somebody on WhatsApp is offering you "a hedge fund" that doubles your money in 30 days, that's not a hedge fund. That's a red flag. Run o.
 
 **CHAPTER 6 · ETFS: A FUND THAT TRADES LIKE A SHARE (4:40-5:40)**
 

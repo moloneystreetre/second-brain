@@ -9,11 +9,11 @@ Format: long-video "steez" format (visuals change every 2-4 s, kinetic text, who
 
 **CHAPTER 1 · HOOK (0:00-0:30)**
 
-Eh, have a seat and let's have our money talk, quickly.
+Eh, have a seat and let's have a chat chat on money, won't be long!
 
-It's that time of year. The Christmas money has landed. Maybe a year-end bonus, maybe gifts from family. And right on time, the messages start. "Join our investment club. 30% every month. My cousin has already collected twice."
+It's that time of year. The Christmas money has landed. Could be your year-end bonus, or gifts from family. And right on time, the messages start. "Join our investment club. 30% every month. My cousin has already collected twice."
 
-Mama Joy almost sent 500,000 Naira last week. Almost. Today, I'll show you the seven red flags she spotted. By the end of this video, you go know how to tell an investment from a Ponzi scheme, before you send one kobo.
+Mama Joy almost sent 500,000 Naira last week. Almost. Today, I'll show you the seven red flags she spotted. By the end of this video, you go know how to tell an investment from a Ponzi scheme, before you send even one kobo.
 
 **CHAPTER 2 · WHAT IS A PONZI SCHEME? (0:30-1:30)**
 
@@ -25,7 +25,7 @@ So, the scheme needs new money coming in every week to keep paying. The early pe
 
 However, new money always slows down. And when it does, the scheme can't pay. Withdrawals get "delayed". Then the app "upgrades". Then the website goes quiet. And the people who joined last lose the most.
 
-Nigeria has seen this film many times. A few big schemes collapsed in recent years and took people's savings with them. So, let's learn the red flags.
+Nigeria has seen this film play many times. A few big schemes collapsed in recent years and took people's savings with them. So, let's learn the red flags.
 
 **CHAPTER 3 · RED FLAG ONE: GUARANTEED HIGH RETURNS (1:30-2:20)**
 
@@ -81,7 +81,7 @@ Step two. Check the registration yourself, on the regulator's own website.
 
 Step three. Sleep on it. Talk to someone you trust who isn't in the scheme.
 
-And remember, real investing on the NGX is boring in the best way. You buy shares of real companies through a registered broker. The shares sit in your own name in your Central Securities Clearing System (CSCS) account. Prices go up and down. Nobody guarantees 30% a month. Patience now! We go get there.
+And remember, real investing on the NGX is boring in the best way. You buy shares of real companies through a registered broker. The shares sit in your own name in your Central Securities Clearing System (CSCS) account. Prices go up and down. Nobody guarantees 30% a month. You just need patience and over time your returns will arrive! We will get there.
 
 **CHAPTER 8 · IF YOU'RE ALREADY IN (6:20-6:50)**
 
