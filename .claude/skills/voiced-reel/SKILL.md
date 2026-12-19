@@ -34,6 +34,7 @@ Save `projects/content-and-marketing/reels/specs-voiced/YYYY-MM-DD-slug.json`:
 
 ## 3. Voice and pictures (vidIQ)
 - Voice: `vidiq_voiceover_generate` with voiceId `naGaNNEY3ODJuDIy4aEA` ("My Voice") and `scriptLines` = the scene lines in order. Save the joined `audioUrl` as `voice.mp3` and the `lines` list (startSeconds, durationSeconds) as `lines.json`. assets.vidiq.com is allowlisted for curl.
+- **Say the website right (Yinka, 19 Dec 2026):** the cloned voice reads "moloneystreetre.com" as "moloney street dot com". In the `scriptLines` sent to vidIQ, always write it as "Moloney Street R-E dot com". Keep "moloneystreetre.com" in the spec's `line` text, so the captions and end card stay correct.
 - Pictures: one `vidiq_image_generate` call per reel, aspectRatio `9:16`, one entry per scene, prompt = `img` + ". Photorealistic, rich forest green and warm gold colour grading, no text, no logos, no watermarks, vertical composition." Poll each job and save as `img_1.png` … `img_N.png` in the same folder. Look at every picture; regenerate one only if it shows text, a logo or something off-topic.
 
 ## 4. Build
