@@ -37,3 +37,8 @@ Formats: **V** = needs voice or talking head · **T** = works text/card-led or c
 | 27 | Year-end bonus: 3 questions before you spend or invest it (debt, cushion, time) | Seasonal / Freshman | V | Bonus season + "double your money" pitches | Used: voiced batch 5 (2026-12-22)
 | 28 | Rights issue explained: what it is, your choices, dilution, the real question | Wed lesson / Sophomore | V | Frequent on the NGX; confusing to shareholders | Used: voiced batch 5 (2026-12-23)
 | 29 | Rumour Test: "This year's biggest loser will bounce back in January" | Thu Rumour Test | V | Year-end myth | Used: voiced batch 5 (2026-12-24)
+| 30 | Tax on your share profits: capital gains tax rules from 2026 and the small-investor exemption (trending Dec 2026) | Trending lesson / Sophomore | V | Loudest market debate in Dec 2026 | Used: voiced batch 6 (2026-12-28)
+| 31 | Treasury bills near 18%: why would anyone still buy stocks? (trending Dec 2026) | Trending lesson / Freshman | V | One-year T-bill rate back near 18% | Used: voiced batch 6 (2026-12-29)
+| 32 | Inflation fell to 13.92%, so why are prices still rising? (trending Dec 2026) | Trending lesson / Freshman | V | Nov 2026 inflation release vs food prices | Used: voiced batch 6 (2026-12-30)
+| 33 | Rumour Test: "The market is falling, sell everything before the new year" | Thu Rumour Test | V | Weak NGX December | Used: voiced batch 6 (2026-12-31)
+| 34 | Happy New Year: 3 money resolutions for 2027 (know what you own, results not gist, pay yourself first) | Seasonal / Freshman | V | New Year's Day | Used: voiced batch 6 (2027-01-01)
