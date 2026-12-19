@@ -33,3 +33,7 @@ Formats: **V** = needs voice or talking head · **T** = works text/card-led or c
 | 23 | Your 2027 NGX investing plan in 7 steps | Weekend long / Freshman | V | New-year planning | Used: long 2026-12-20-long-2027-investing-plan
 | 24 | Investment or Ponzi? 7 red flags before you send your money (festive bonus season) | Weekend long / Freshman | V | Scheme collapses keep hitting Nigerian savers; evergreen, shareable | Used: long 2026-12-27-long-ponzi-red-flags
 | 25 | Index funds, mutual funds, hedge funds and ETFs for NGX investors (inbox qbaZHZkadfg, 126x) | Weekend long / Freshman | V | 2.1m-view angle; ties to our ETF Centre | Used: long 2026-12-26-long-funds-explained
+| 26 | What is a stock? Owning a slice of a real company, two ways to earn, how to buy (inbox npGppTAUp1E, 651x) | Mon lesson / Freshman | V | Beginner explainers are the biggest outliers | Used: voiced batch 5 (2026-12-21)
+| 27 | Year-end bonus: 3 questions before you spend or invest it (debt, cushion, time) | Seasonal / Freshman | V | Bonus season + "double your money" pitches | Used: voiced batch 5 (2026-12-22)
+| 28 | Rights issue explained: what it is, your choices, dilution, the real question | Wed lesson / Sophomore | V | Frequent on the NGX; confusing to shareholders | Used: voiced batch 5 (2026-12-23)
+| 29 | Rumour Test: "This year's biggest loser will bounce back in January" | Thu Rumour Test | V | Year-end myth | Used: voiced batch 5 (2026-12-24)
