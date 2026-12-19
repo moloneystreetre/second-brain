@@ -23,7 +23,7 @@ Save `projects/content-and-marketing/reels/specs-voiced/YYYY-MM-DD-slug.json`:
 ```
 - 6-7 scenes, about 180-200 spoken words in total (75-85 s). Keep the whole script under 1,200 characters.
 - Write every `line` in Yinka's style: read `references/examples/yinka-script-style.md` first. Openers "Come sit down a minute for a quick money talk." or "Eh, have a seat and let's have our money talk, quickly." (never "Sit down small"); fuller sentences to "you"; light pidgin at a turn ("Patience now! We go get there."); spell out abbreviations in speech (Central Securities Clearing System, Bank Verification Number); amounts as words ("20,000 Naira").
-- Last scene: head "Know the stock before you buy the story.", body "One plain-English money lesson every weekday at moloneystreetre.com", line ends "Know the stock before you buy the story. See you on Moloney Street."
+- Last scene (approved 19 Dec 2026): head "Know the stock before you buy the story.", body "Free while we build our community: join at moloneystreetre.com", line ends "Join free at moloneystreetre.com. Know the stock before you buy the story. See you on Moloney Street."
 - `img`: a Nigerian scene that fits the line, people or objects, no text. The builder adds the style suffix below.
 - Public-content rules apply: no source, outlet or logo named for anything available on the NGX; illustrative numbers labelled; no buy/sell calls. No level badges (Freshman/Junior etc.) anywhere.
 
