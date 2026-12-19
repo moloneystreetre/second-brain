@@ -14,7 +14,12 @@ A vertical lesson reel in the house long-video style, voiced with Yinka's cloned
 - Check every slot date is really a weekday (`date -d 2026-12-05 +%A`) before naming files or captions. Saturday and Sunday belong to the long videos. Also check that time words in a script (e.g. "before December") still make sense on the air date.
 
 ## 1. Pick the topics
-Next unused ideas from `projects/content-and-marketing/video-ideas-bank.md` (now that the voice exists, any format works), or Yinka's inbox (`OneDrive\PA MoloneyStreetRe\video-ideas\1-inbox.txt`, see the video-script skill). Mark each idea used with the reel's file name. One idea per reel.
+**Start with what's trending (Yinka, 19 Dec 2026).** Before each batch, search the web (extended mode) for what Nigerians are already talking about in money and markets this week: NGX moves, tax changes, Treasury bill and bond rates, inflation and the naira, budget and policy news, scams in the news, big company events. Pick the stories with real conversation behind them and turn each into a plain-English lesson or a Rumour Test. Aim for at least half the batch from trending stories; fill the rest from the ideas bank or inbox.
+- House rules still apply: never name the outlet or site a story came from; NGX figures are "NGX market data" / "MSRe data"; facts not available on the NGX (tax, T-bill rates, inflation) are said plainly as official figures, checked against the official source, and flagged to Yinka in the drafts message.
+- Explain the story, never call a trade: no "buy/sell", no stock tips, no predictions.
+- List the trending topics, the one-line "why people are talking" and the angle in the approval message, and log each in the ideas bank as used.
+
+Otherwise: next unused ideas from `projects/content-and-marketing/video-ideas-bank.md` (now that the voice exists, any format works), or Yinka's inbox (`OneDrive\PA MoloneyStreetRe\video-ideas\1-inbox.txt`, see the video-script skill). Mark each idea used with the reel's file name. One idea per reel.
 
 ## 2. Write the spec
 Save `projects/content-and-marketing/reels/specs-voiced/YYYY-MM-DD-slug.json`:
