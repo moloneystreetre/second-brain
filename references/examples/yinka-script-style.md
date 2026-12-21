@@ -7,6 +7,9 @@ Learned from Yinka's own edits to the four long-video scripts on 27 Nov 2026 (dr
   - "Come sit down a minute for a quick money talk."
   - "Eh, have a seat and let's have our money talk, quickly."
   - "Moloney Street, good morning." (kept as it is)
+  - "Grab a seat my friend, let's have a minute for a quick money talk." (18 Dec)
+  - "Eh, have a seat and let's have a chat chat on money, won't be long!" (18 Dec)
+- Vary the opener from video to video; don't reuse the same line two weekends running.
 
 ## Sentences
 - Fuller, explained sentences, not clipped fragments. "First, growth." became "First, is growth. You put ₦1 million in, you added nothing..."
@@ -19,6 +22,13 @@ Learned from Yinka's own edits to the four long-video scripts on 27 Nov 2026 (dr
 - A light touch of pidgin in the hook or at a turn: "Patience now! We go get there.", "By the end of this video, you go understand."
 - Personify the villain: "Mr. Inflation".
 - Don't lean on one food or scene in the hook: "No big grammar. Just simplicity." (not "Just suya").
+
+## More from Yinka's edits (18 Dec 2026, funds + Ponzi scripts)
+- Tell the hook as a little story in the past tense, with the action spelled out in quotes: "His friend told him to 'Buy a fund.' But his uncle said, 'Buy mutual fund.'" (not a run of "X says, Y says").
+- Warm pidgin particles and slang in small doses: "Run o.", "my bro", "habi?" (Yinka's spelling of the tag question, not "abi").
+- Promise lines in plain English: "By the end of this video, you will understand..." Pidgin "you go know" is fine too, but don't use it in every script.
+- Closing reassurance in full English, not a pidgin slogan: "You just need patience and over time your returns will arrive! We will get there." (replaced "Patience now! We go get there.")
+- Add the small emphasis words people use when talking: "before you send even one kobo", "seen this film play many times", "Could be your year-end bonus, or gifts from family".
 
 ## Names in examples
 - Use everyday, neutral names that travel across Nigeria and the diaspora: Mama Joy, Uncle Peter, Judith, Bayo. Avoid stacking names from one ethnic group.
