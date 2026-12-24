@@ -9,15 +9,16 @@ Format: long-video "steez" format (visuals change every 2-4 s, kinetic text, who
 
 **CHAPTER 1 · HOOK (0:00-0:50)**
 
-Happy New Year, Moloney Street! Come sit down a minute for a quick money talk.
+Happy New Year, Moloney Street! Grab a seat next to me so we can start our money talk chat, as the year begins.
 
-Judith had 100,000 Naira and two shares to choose from. One was 8 Naira. The other was 400 Naira. Her friend told her, "Buy the 8 Naira one, it's cheap! You will get plenty." So she almost did.
+Judith had 100,000 Naira and two shares to choose from. One was 8 Naira per share while the other was 400 Naira. Her friend said to her, "Buy the 8 Naira one, it's cheap! You will get plenty." And she almost did.
 
-But here's the thing. The 8 Naira share was the expensive one. The 400 Naira share was the cheaper one. How? No big grammar. Just simplicity. By the end of this video, you will understand how to check if a share price is cheap, fair, or too much.
+But here's the thing. The 8 Naira share was the expensive one. The 400 Naira share was the cheaper one. How? Hey, no big grammar. Just simplicity as I always say. By the end of this video, you will understand how to check if a share price is cheap, fair, or too much.
 
 **CHAPTER 2 · JOIN US FIRST (early ask) (0:50-1:00)**
 
-Before we start: Premium on moloneystreetre.com is free while we build our community. Join free, the link is in the description. Now, let's go.
+Before we start: Premium on moloneystreetre.com is free while we build our community, why not join free now? The link is in the description. Do that while I wait for you...
+Now, let's go.
 
 **CHAPTER 3 · PRICE IS NOT VALUE (1:00-1:50)**
 
@@ -39,7 +40,7 @@ Company A costs 8 Naira, and it earned 20 kobo per share last year. 8 divided by
 
 Company B costs 400 Naira, and it earned 50 Naira per share. 400 divided by 50 is 8. So she's paying 8 Naira for every 1 Naira of yearly profit.
 
-Now look closely. If Judith puts her 100,000 Naira in Company A, she gets 12,500 shares, and her slice of the yearly profit is 2,500 Naira. In Company B, she gets only 250 shares, but her slice of the profit is 12,500 Naira. Fewer shares, five times the profit behind her money.
+Now let's look closely. If Judith puts her 100,000 Naira in Company A, she gets 12,500 shares, and her slice of the yearly profit is 2,500 Naira. In Company B, she gets only 250 shares, but her slice of the profit is 12,500 Naira. Fewer shares, five times the profit behind her money.
 
 Plenty shares is not plenty value, my bro.
 
@@ -55,7 +56,7 @@ Same share, two answers. So if anybody shouts "It's cheap!", ask them, compared 
 
 **CHAPTER 6 · MID-ROLL CARD (5 seconds) (4:20-4:25)**
 
-Want to see the P/E for every NGX company? It's on our site, and you can join free.
+Want to see the P/E for every NGX company? It's on our site, moloneystreetre.com, and you can join free.
 
 **CHAPTER 7 · WHEN LOW IS A TRAP (4:25-5:30)**
 

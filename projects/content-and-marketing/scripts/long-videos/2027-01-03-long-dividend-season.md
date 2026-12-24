@@ -9,17 +9,17 @@ Format: long-video "steez" format (visuals change every 2-4 s, kinetic text, who
 
 **CHAPTER 1 · HOOK (0:00-0:50)**
 
-Eh, have a seat and let's have our money talk, quickly.
+Eh, have a seat and let's have our money talk, sharperly.
 
 Last year, Uncle Peter heard that a company was paying a dividend. He rushed to buy the shares on the Friday. On payment day, his neighbour's phone went "ping!" Credit alert. Uncle Peter's phone? Silent. He owned the shares o, but he got nothing.
 
 Why? He missed one date, by one day.
 
-Dividend season is around the corner. By the end of this video, you will understand the dates that matter, how much really lands in your account, and the dividend trap that catches even smart people.
+Dividend season is coming round again for 2027. By the end of this video, you will understand the dates that matter, how much really lands in your account, and the dividend trap that catches even smart people.
 
 **CHAPTER 2 · JOIN US FIRST (early ask) (0:50-1:00)**
 
-Before we start: Premium on moloneystreetre.com is free while we build our community. Join free, the link is in the description. Now, let's go.
+Before we start: Premium on moloneystreetre.com is free while we build our community. Join free, we're looking forward to having you on, the link is in the description. Now, back to our talk.
 
 **CHAPTER 3 · WHAT IS DIVIDEND SEASON? (1:00-2:00)**
 
@@ -57,17 +57,17 @@ Now, is 2 Naira 50 kobo good? That depends on the price. If the share costs 40 N
 
 **CHAPTER 6 · MID-ROLL CARD (5 seconds) (4:30-4:40)**
 
-Want to see the dividend dates for NGX companies in one place? It's on our dividend calendar. Join free.
+Want to see the dividend dates for NGX companies in one place? It's on moloneystreetre.com's dividend calendar. Join now, for free.
 
 **CHAPTER 7 · NO FREE MONEY (4:40-5:30)**
 
-Now somebody will say, "So let me buy just before the qualification date, collect the dividend, and sell the next day. Sharp guy!"
+Now somebody will say, "So let me buy just before the qualification date, collect the dividend, and sell the next day. Sharp guy, you be o!"
 
-Eh, not so fast. Once the share goes ex-dividend, new buyers won't get that payment. So the price usually drops by about the size of the dividend. The 40 Naira share may open around 37 Naira 50 kobo.
+But, not so fast, dude! Once the share goes ex-dividend, new buyers won't get that payment. So the price usually drops by about the size of the dividend paid. The 40 Naira share may open around 37 Naira 50 kobo.
 
 So you gain on one side and lose about the same on the other. Then remove the tax and the broker's fees, and you may even be behind.
 
-Dividends reward owners who stay. Not visitors.
+Dividends reward owners who stay. Not visitors, you hear me so!
 
 **CHAPTER 8 · THE DIVIDEND TRAP (5:30-6:45)**
 
@@ -101,7 +101,7 @@ On moloneystreetre.com, our Dividends page has a calendar with the qualification
 
 **SIGN-OFF (8:10-8:30)**
 
-Know your date, know your tax, and check the profit behind the payment. You just need patience! We will get there. Small small, the bird builds its nest.
+Know your date, know your tax, and check the profit behind the payment. You just need patience! We will get there in the end. Small small, the bird builds its nest.
 
 Know the stock before you buy the story. See you on Moloney Street.
 
