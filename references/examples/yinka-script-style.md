@@ -38,6 +38,12 @@ Learned from Yinka's own edits to the four long-video scripts on 27 Nov 2026 (dr
 - Own the catchphrase: "Hey, no big grammar. Just simplicity as I always say."
 - Softer lead-ins: "Now let's look closely." / "We will get there in the end."
 
+## More from Yinka's edits (25 Dec 2026, 2027 outlook script)
+- New Year opener: "Happy New Year my people, welcome to 2027 and to Moloney Street! Sit down for a reflection into the year ahead on money talk."
+- A character's outburst in pidgin: "Where dis my money go?" (replaced "Who ate my money?"). Answer them with warmth and a title: "Nobody took your money, Oga Bayo."
+- Tease the viewer at the sign-up ask: "Oya, you have joined habi? Ok, let's go."
+- Small nudges at the end of a line: "Watch out for it.", "you can join free, today!"
+
 ## Names in examples
 - Use everyday, neutral names that travel across Nigeria and the diaspora: Mama Joy, Uncle Peter, Judith, Bayo. Avoid stacking names from one ethnic group.
 
