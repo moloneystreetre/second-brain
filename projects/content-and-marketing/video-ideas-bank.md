@@ -33,3 +33,5 @@ Formats: **V** = needs voice or talking head · **T** = works text/card-led or c
 | 23 | Your 2027 NGX investing plan in 7 steps | Weekend long / Freshman | V | New-year planning | Used: long 2026-12-20-long-2027-investing-plan
 | 24 | Investment or Ponzi? 7 red flags before you send your money (festive bonus season) | Weekend long / Freshman | V | Scheme collapses keep hitting Nigerian savers; evergreen, shareable | Used: long 2026-12-27-long-ponzi-red-flags
 | 25 | Index funds, mutual funds, hedge funds and ETFs for NGX investors (inbox qbaZHZkadfg, 126x) | Weekend long / Freshman | V | 2.1m-view angle; ties to our ETF Centre | Used: long 2026-12-26-long-funds-explained
+| 35 | Cheap or overvalued? How to tell if a share price is fair (inbox TX98OohJiaU, 44x) | Weekend long / Junior | V | Follows the P/E reel; keeps the 13 Dec promise | Used: long 2027-01-02-long-cheap-or-overvalued
+| 36 | Dividend season 2027: the four dates, the 10% tax and the dividend trap (long version of #8) | Weekend long / Freshman | V | Timed for full-year results season | Used: long 2027-01-03-long-dividend-season
