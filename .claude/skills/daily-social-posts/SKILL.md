@@ -46,9 +46,24 @@ Yinka's posts use a branded card (see `references/examples/weekly-street-note-li
 - Signal chips: counts of **Strong**, **rising** and **falling** names from the platform
 - Link to the relevant moloneystreetre.com page
 - Hashtags: #NGX #NigerianStocks #MSReAnalytics #Investing
-- Button line: "Subscribe for the full brief → moloneystreetre.com"
+- Button line: that weekday's sign-up line (see "Sign-up engine" below)
 - Footer line: "Research and education, not personal advice."
 Colours: forest green header (#1E3F11 to #122A0C), white title, cream/light body, gold accents (#D4A85A).
+
+## Sign-up engine (approved by Yinka, 19 Dec 2026)
+Premium stays free while we build our community, and the daily posts drive sign-ups and community (no separate WhatsApp room for now).
+1. **Hook from tonight's data**: open every caption with a number or question from the day, e.g. "11 NGX stocks scored 72+ tonight. Is yours one of them?"
+2. **Weekday sign-up line** at the end of every post:
+   - Mon: "Premium is free while we build our community. Join free → moloneystreetre.com"
+   - Tue: "Tonight's score for every NGX stock, free while we build our community → moloneystreetre.com"
+   - Wed: "New to the NGX? Start the free 22-lesson Beginner Pathway → moloneystreetre.com"
+   - Thu: "Track your NGX portfolio for free → moloneystreetre.com"
+   - Fri: "This week's full research note is free for members → moloneystreetre.com"
+3. **Nightly community question**, e.g. "Which stock should we explain next? Tell us below." Log answers with the comment-replies skill; the best becomes a "You asked, we explained" reel or note.
+4. **Pinned comment with the link** on Instagram, Facebook, TikTok and YouTube Shorts (link in bio where links don't work).
+5. **Friday community line** with the real site member count only, e.g. "27 investors and counting. Help us reach 100."
+6. **Tracked links** per platform (e.g. moloneystreetre.com/?ref=ig) only if the site records them; otherwise plain links.
+Education only: no return promises, and no "limited time" wording while Premium is free with no end date.
 
 ## Reel with music (Instagram, Facebook, TikTok, LinkedIn, YouTube Shorts)
 Still images can't carry music, so each day's card also becomes a 15-second vertical reel:

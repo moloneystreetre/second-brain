@@ -42,3 +42,5 @@ Formats: **V** = needs voice or talking head · **T** = works text/card-led or c
 | 32 | Inflation fell to 13.92%, so why are prices still rising? (trending Dec 2026) | Trending lesson / Freshman | V | Nov 2026 inflation release vs food prices | Used: voiced batch 6 (2026-12-30)
 | 33 | Rumour Test: "The market is falling, sell everything before the new year" | Thu Rumour Test | V | Weak NGX December | Used: voiced batch 6 (2026-12-31)
 | 34 | Happy New Year: 3 money resolutions for 2027 (know what you own, results not gist, pay yourself first) | Seasonal / Freshman | V | New Year's Day | Used: voiced batch 6 (2027-01-01)
+| 35 | Cheap or overvalued? How to tell if a share price is fair (inbox TX98OohJiaU, 44x) | Weekend long / Junior | V | Follows the P/E reel; keeps the 13 Dec promise | Used: long 2027-01-02-long-cheap-or-overvalued
+| 36 | Dividend season 2027: the four dates, the 10% tax and the dividend trap (long version of #8) | Weekend long / Freshman | V | Timed for full-year results season | Used: long 2027-01-03-long-dividend-season
