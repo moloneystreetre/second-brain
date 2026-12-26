@@ -1,5 +1,5 @@
 # DEAD WOMAN'S SHARES
-**Episode 6: THE BROTHER. Draft for Yinka's approval, 26 December 2026**
+**Episode 6: THE BROTHER. Script approved by Yinka, 26 December 2026**
 
 Script only. Nothing is made until Yinka decides on Friday 15 January 2027 whether episode 6 goes ahead.
 
