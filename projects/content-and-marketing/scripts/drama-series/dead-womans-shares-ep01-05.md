@@ -1,11 +1,11 @@
 # DEAD WOMAN'S SHARES
-**Season 1, episodes 1 to 5. Approved by Yinka, 26 December 2026. To be filmed with real actors**
+**Season 1, episodes 1 to 5. Approved by Yinka, 26 December 2026. To be made with AI characters, set in Lagos**
 
 A records clerk in Lagos finds a form signed last Tuesday by her mother, who was buried nine years ago. It controls 49 million shares, and two of the richest people in the city need them.
 
 - **Format:** vertical 9:16, about 75 to 90 seconds an episode, burned-in captions.
 - **Shape of every episode:** a hook in the first 3 seconds, one or two locations, a cliffhanger, then a short money lesson in Yinka's voice over the end card.
-- **Works for actors or AI characters:** four faces, simple rooms, and no crowd that has to speak.
+- **Made with AI characters:** four faces, simple rooms in Lagos, and no crowd that has to speak.
 - **Other title options:** *The Register*, *Forty-Nine Million*.
 
 Every person, company and share here is invented. Show this card for the first 2 seconds of every episode, small, at the bottom:
@@ -32,7 +32,7 @@ Nobody has 50%. Next month the shareholders vote on whether to remove Chief as a
 
 ## The cast
 
-**Casting rule (Yinka, 26 December 2026):** every character is Black. All four leads are Black Nigerians, and so is everyone else on screen: Morayo in the photograph, the shareholders in the hall, and any hands or passers-by. This applies to real actors and to AI characters.
+**Casting rule (Yinka, 26 December 2026):** every character is Black. All four leads are Black Nigerians, and so is everyone else on screen: Morayo in the photograph, the shareholders in the hall, and any hands or passers-by. This applies to every AI character and every background person.
 
 ### 1. ENITAN "ENI" BADEJOKO, 27. The clerk
 - **Looks:** Black Nigerian woman, slim, medium height, dark brown skin, round face, wide watchful eyes. Small gap in her front teeth. Neat shoulder-length braids tied back.
@@ -404,7 +404,7 @@ Eni grips the bangle.
 Questions left open for episodes 6 to 10: who is in the grave, who Morayo has been hiding from, what the market women are owed, and whether Dozie turns against his mother. Viewers' answers to "How should Eni vote?" can shape episode 6.
 
 ## Production notes
-- **Real actors:** four people and four rooms (office, Chief's office, rooftop with a parked car, hall). Two shooting days looks realistic, and that is my estimate.
+- **Setting:** Lagos throughout. Skyline, streets, weather, cars and interiors should all look like Lagos.
 - **AI characters:** make one approved reference picture of each character first and reuse it in every shot. Keep the "always wears" items fixed. Do not base any face on a real person. Every picture and video prompt must say "Black Nigerian" for each person in the shot, background people included, with natural skin tones and hair, and no skin lightening.
 - **Voices:** four different character voices. Keep Yinka's own voice for the end card only.
 - **Sound:** low talking-drum pulse under the tension, one hard hit on each reveal, silence on the final line.
@@ -415,7 +415,7 @@ Questions left open for episodes 6 to 10: who is in the grave, who Morayo has be
 - A proxy form must reach the company at least 48 hours before the meeting. The envelope arrived on Tuesday; the meeting is on Friday.
 - Heirs normally need a death certificate plus probate or letters of administration before a registrar will transfer shares. That is why Eni cannot simply claim them.
 - Shareholders can remove a director by ordinary resolution, which means more than half of the votes cast. The director must get advance notice.
-- The people and company names turned up no obvious match in a quick web search. Repeat the check, including the company register, before filming.
+- The people and company names turned up no obvious match in a quick web search. Repeat the check, including the company register, before publishing.
 
 ## Compliance check: PASS
 Invented companies only, no real stock, no buy or sell call, no price target and no return promise. The tips in episodes 3 and 4 are shown causing a loss. Both the fiction notice and the "not personal advice" line appear in every episode.
