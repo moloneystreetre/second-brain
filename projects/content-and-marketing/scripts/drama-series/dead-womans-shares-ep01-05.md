@@ -237,7 +237,7 @@ Beat. The music seems to drop away.
 
 **DOZIE:** Eni, lower your voice.
 
-**ENI:** That is insider dealing. People go to prison.
+**ENI:** That is insider dealing. People can go to prison for this.
 
 The joke leaves his face.
 
@@ -271,7 +271,7 @@ Dozie swallows. Suddenly he looks about ten years old.
 
 **[0:00] FULL SCREEN.** Red numbers falling: ₦53... ₦47... ₦41... ₦34.
 
-**LANDLADY** (voice note, crying): Eni, they said it was a sure thing. Where dis my money go?
+**LANDLADY** (voice note, crying): Eni, they said it was a sure thing, but where has my money gone?
 
 **TITLE CARD**
 
