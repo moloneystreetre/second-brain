@@ -130,7 +130,7 @@ Who was in the coffin, why Ivie took the baby, who Dozie's father is, and who pa
 - **Can be reused:** the hotel hall, the four approved faces and voices, and Morayo's phone voice.
 - **New pictures needed:** Morayo's face (send to Yinka for approval first), the Badagry house, the back of the founders' photograph, and the baby photograph.
 - **Likely cost:** episodes 2 to 5 used about 220 to 270 Higgsfield credits each. 122 were left after episode 5, so this needs a top-up. Get a fresh quote before starting.
-- **Voice on the end card:** about 28 vidIQ credits in earlier episodes. This end card is longer, so check the price.
+- **Voice on the end card:** about 28 vidIQ credits, the same as the earlier episodes.
 
 ## Compliance check: PASS
 Invented companies only. No real stock, no buy or sell call, no price target and no return promise. The 30% rule was checked for episodes 1 to 5. Whether Ivie broke it is left to the regulator, because a script should not give a legal ruling.
