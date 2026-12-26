@@ -1,5 +1,5 @@
 # DEAD WOMAN'S SHARES
-**Season 1, episodes 1 to 5. Draft for Yinka's approval, 25 December 2026**
+**Season 1, episodes 1 to 5. Approved by Yinka, 26 December 2026. To be filmed with real actors**
 
 A records clerk in Lagos finds a form signed last Tuesday by her mother, who was buried nine years ago. It controls 49 million shares, and two of the richest people in the city need them.
 
@@ -87,7 +87,7 @@ She looks up.
 
 **[0:08] WIDE.** An empty office, shelves of old files. Dozie strolls in with a paper bag of puff-puff and leans over her shoulder.
 
-**DOZIE:** Eni! Office don close. Even dead people are resting.
+**DOZIE:** Eni! The office has closed. Even dead people are resting.
 
 **ENI:** Not this one. Account four-one-seven, Morayo Badejoko. She wants to change her bank details.
 
@@ -101,7 +101,7 @@ His smile slips for half a second.
 
 **ENI:** Mummy hooked her j, like a fish hook. This one is straight. Somebody copied her.
 
-**DOZIE:** It's old shares, Eni. Small change. Leave it.
+**DOZIE:** It's just old shares, Eni. It can't be more than small change, so leave it.
 
 She types her password. **Dozie watches her fingers, not the screen.** *(Hold this. It pays off in episode 4.)*
 
@@ -173,13 +173,13 @@ She turns her gold ring.
 
 **ENI:** Why did nobody ever tell us?
 
-**CHIEF:** Five per cent, and we must publish the name. Hers is just below. So nobody asked.
+**CHIEF:** Anyone with five per cent, we must publish their name. Hers is just below that, so nobody asked.
 
 **IVIE** (leaving, close to Eni's ear): Be careful, my dear. He smiles like that before he buries things.
 
 The door closes.
 
-**[0:58] CHIEF:** Tear that form. Forget the account. On Monday you become head of department.
+**[0:58] CHIEF:** Tear up that form and forget the account. On Monday, you will become head of department.
 
 **ENI:** Did you know my mother, sir?
 
@@ -223,7 +223,7 @@ Eni touches the same bangle on her own wrist.
 
 **DOZIE:** People hear things now.
 
-**ENI:** The fight. The vote. The four point nine. I told only one person.
+**ENI:** The fight, the vote, the four point nine. I told only one person about all of this.
 
 Beat. The music seems to drop away.
 
@@ -281,7 +281,7 @@ Dozie swallows. Suddenly he looks about ten years old.
 
 He puts the phone down and sees Eni in the doorway.
 
-**CHIEF:** The bank. I borrowed against my shares. Below thirty-five Naira, they can sell them.
+**CHIEF:** It's the bank. I borrowed money against my shares, and if the price falls below thirty-five Naira, they can sell them.
 
 **ENI:** So they pushed the price up to drop it on your head.
 
@@ -309,7 +309,7 @@ He slides a second photo across the desk. **Dozie in a graduation gown. Ivie bes
 
 She works it out aloud.
 
-**ENI:** Twenty-nine, plus four point nine. In her own name she crosses thirty. So she used a dead woman.
+**ENI:** Twenty-nine plus four point nine takes her past thirty. She couldn't do that in her own name, so she used a dead woman's.
 
 **[1:06]** Her phone buzzes.
 
@@ -351,7 +351,7 @@ Gasps. Ivie turns her ring.
 
 **IVIE:** You approved that account yourself, my dear.
 
-**ENI:** My password did. At eleven forty at night. The gate book says I left at seven.
+**ENI:** My password did, at eleven forty at night. But the gate book says I left at seven.
 
 She holds up the book and turns to Dozie.
 
