@@ -32,8 +32,10 @@ Nobody has 50%. Next month the shareholders vote on whether to remove Chief as a
 
 ## The cast
 
+**Casting rule (Yinka, 26 December 2026):** every character is Black. All four leads are Black Nigerians, and so is everyone else on screen: Morayo in the photograph, the shareholders in the hall, and any hands or passers-by. This applies to real actors and to AI characters.
+
 ### 1. ENITAN "ENI" BADEJOKO, 27. The clerk
-- **Looks:** slim, medium height, dark brown skin, round face, wide watchful eyes. Small gap in her front teeth. Neat shoulder-length braids tied back.
+- **Looks:** Black Nigerian woman, slim, medium height, dark brown skin, round face, wide watchful eyes. Small gap in her front teeth. Neat shoulder-length braids tied back.
 - **Always wears:** mustard-yellow blouse, navy trousers, staff ID on a green lanyard, her mother's thin silver bangle on the left wrist.
 - **Voice:** soft and quick, plain Nigerian English. When she is angry she gets quieter, not louder.
 - **Manner:** notices small things. Touches the bangle when she is thinking.
@@ -41,7 +43,7 @@ Nobody has 50%. Next month the shareholders vote on whether to remove Chief as a
 - **Hides:** she has been telling a friend confidential things from work.
 
 ### 2. CHIEF RUFUS AKINSOWA, 66. The founder
-- **Looks:** tall and heavy, very dark skin, close-cut white hair, trimmed white beard, tired eyes.
+- **Looks:** Black Nigerian man, tall and heavy, very dark skin, close-cut white hair, trimmed white beard, tired eyes.
 - **Always wears:** cream agbada with gold embroidery, burgundy cap, coral beads on the right wrist, black walking stick with a brass top.
 - **Voice:** deep and slow. Long pauses. Never raises it.
 - **Manner:** speaks like a grandfather, bargains like a trader.
@@ -49,7 +51,7 @@ Nobody has 50%. Next month the shareholders vote on whether to remove Chief as a
 - **Hides:** who really paid for the first mill.
 
 ### 3. MADAM IVIE OSAGIEDE, 52. The raider
-- **Looks:** tall, upright, warm brown skin, high cheekbones, short silver-grey natural hair, deep red lipstick.
+- **Looks:** Black Nigerian woman, tall, upright, deep brown skin, high cheekbones, short silver-grey natural hair, deep red lipstick.
 - **Always wears:** emerald-green tailored trouser suit, one large gold ring, no other jewellery.
 - **Voice:** low, polished, amused. Every sentence sounds finished.
 - **Manner:** never sits until she has won. Turns the ring when she is lying.
@@ -57,14 +59,14 @@ Nobody has 50%. Next month the shareholders vote on whether to remove Chief as a
 - **Hides:** she has a son.
 
 ### 4. DOZIE NWAKIRE, 29. The best friend
-- **Looks:** athletic, medium brown skin, sharp low fade, neat moustache, easy smile with a dimple on the right.
+- **Looks:** Black Nigerian man, athletic, rich brown skin, sharp low fade, neat moustache, easy smile with a dimple on the right.
 - **Always wears:** sky-blue shirt with rolled sleeves, tan trousers, big steel watch he cannot afford.
 - **Voice:** fast, warm, playful, with a little pidgin. When he is caught, the jokes stop.
 - **Manner:** always brings food. Always looks at the screen before he looks at you.
 - **Wants:** his mother's approval.
 - **Hides:** whose son he is.
 
-**Never seen until later:** MORAYO BADEJOKO, Eni's mother. In these five episodes she is a face in a photograph, a signature and, at the very end, a voice: warm, tired and a little hoarse.
+**Never seen until later:** MORAYO BADEJOKO, Eni's mother, a Black Nigerian woman with Eni's round face and wide eyes. In these five episodes she is a face in a photograph, a signature and, at the very end, a voice: warm, tired and a little hoarse.
 
 **The clue to protect:** Morayo hooks the letter **j** in "Badejoko" like a fish hook. The forged signature has a straight j. The real one has the hook. Show both in close-up, the same size, so viewers can compare.
 
@@ -403,7 +405,7 @@ Questions left open for episodes 6 to 10: who is in the grave, who Morayo has be
 
 ## Production notes
 - **Real actors:** four people and four rooms (office, Chief's office, rooftop with a parked car, hall). Two shooting days looks realistic, and that is my estimate.
-- **AI characters:** make one approved reference picture of each character first and reuse it in every shot. Keep the "always wears" items fixed. Do not base any face on a real person.
+- **AI characters:** make one approved reference picture of each character first and reuse it in every shot. Keep the "always wears" items fixed. Do not base any face on a real person. Every picture and video prompt must say "Black Nigerian" for each person in the shot, background people included, with natural skin tones and hair, and no skin lightening.
 - **Voices:** four different character voices. Keep Yinka's own voice for the end card only.
 - **Sound:** low talking-drum pulse under the tension, one hard hit on each reveal, silence on the final line.
 
