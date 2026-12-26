@@ -44,6 +44,14 @@ Learned from Yinka's own edits to the four long-video scripts on 27 Nov 2026 (dr
 - Tease the viewer at the sign-up ask: "Oya, you have joined habi? Ok, let's go."
 - Small nudges at the end of a line: "Watch out for it.", "you can join free, today!"
 
+## Drama dialogue (26 Dec 2026, "Dead Woman's Shares" episodes 1 to 5)
+Yinka changed two lines and kept everything else, so these are early signals, mainly for characters in a story:
+- Finish the thought, even in a tense moment: "People go to prison." became "People can go to prison for this."
+- State consequences accurately: "can go", not "go".
+- Join two short lines with a linking word: "they said it was a sure thing. Where dis my money go?" became "they said it was a sure thing, but where has my money gone?"
+- An upset character speaks plain, full English. Pidgin outbursts ("Where dis my money go?") still suit the host's own videos, where Yinka wrote that line on 25 Dec.
+- Short opening hooks and one-line cliffhangers were kept as written, so they can stay short.
+
 ## Names in examples
 - Use everyday, neutral names that travel across Nigeria and the diaspora: Mama Joy, Uncle Peter, Judith, Bayo. Avoid stacking names from one ethnic group.
 
