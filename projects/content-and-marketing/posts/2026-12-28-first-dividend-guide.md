@@ -1,7 +1,7 @@
 # Social posts: 2026-12-28 (Mon), first dividend guide
 
 **Main idea:** Own Dangote Refinery shares? Get your bank account registered before 15 January.
-**Status:** awaiting Yinka's approval. Proposed time: 17:00 London (18:00 Lagos).
+**Status:** approved by Yinka 27 Dec, scheduled for 28 Dec 17:00 London (18:00 Lagos).
 **Picture (all three):** project files, projects-2027/first-dividend-whatsapp-card.png (1080x1350)
 **Source figures:** interim dividend ₦16 a share, register date 15/01/2027, payment date 29/01/2027, 10% withholding tax: NGX market data, checked 27/12/2026. 10 x 16 = 160, less 16 tax = 144.
 **Compliance:** PASS. One named company, used for its dividend dates only. No call to buy or sell, no price.
