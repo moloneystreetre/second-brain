@@ -26,7 +26,7 @@ Every person, company and share here is invented. Show this card for the first 2
 
 Nobody has 50%. Next month the shareholders vote on whether to remove Chief as a director. That is why a dead woman's 4.9% is suddenly worth fighting for.
 
-**Quillmark Registrars** is the invented office that keeps the list of who owns Delmara's shares. Eni works there.
+**Rollbury Registrars** is the invented office that keeps the list of who owns Delmara's shares. Eni works there.
 
 ---
 
@@ -73,7 +73,7 @@ Nobody has 50%. Next month the shareholders vote on whether to remove Chief as a
 ---
 
 ## EPISODE 1: THE SIGNATURE
-*About 85 seconds. Location: Quillmark Registrars, night. Eni, Dozie, Chief (voice only).*
+*About 85 seconds. Location: Rollbury Registrars, night. Eni, Dozie, Chief (voice only).*
 
 **[0:00] CLOSE-UP.** One desk lamp. A form. Eni's finger rests under a signature.
 
