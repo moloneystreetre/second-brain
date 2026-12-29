@@ -30,6 +30,28 @@ Learned from Yinka's own edits to the four long-video scripts on 27 Nov 2026 (dr
 - Closing reassurance in full English, not a pidgin slogan: "You just need patience and over time your returns will arrive! We will get there." (replaced "Patience now! We go get there.")
 - Add the small emphasis words people use when talking: "before you send even one kobo", "seen this film play many times", "Could be your year-end bonus, or gifts from family".
 
+## More from Yinka's edits (24 Dec 2026, cheap-or-overvalued + dividend season scripts)
+- New openers: "Grab a seat next to me so we can start our money talk chat, as the year begins." / "Eh, have a seat and let's have our money talk, sharperly." ("sharperly" is deliberate; keep it).
+- Make the sign-up ask a warm invitation, as if the viewer is in the room: "why not join free now? The link is in the description. Do that while I wait for you..." / "we're looking forward to having you on". Then return with "Now, back to our talk."
+- Say the site name out loud in the mid-roll card too: "It's on our site, moloneystreetre.com, and you can join free."
+- Playful asides at a turn: "Sharp guy, you be o!", "But, not so fast, dude!", "Not visitors, you hear me so!"
+- Own the catchphrase: "Hey, no big grammar. Just simplicity as I always say."
+- Softer lead-ins: "Now let's look closely." / "We will get there in the end."
+
+## More from Yinka's edits (25 Dec 2026, 2027 outlook script)
+- New Year opener: "Happy New Year my people, welcome to 2027 and to Moloney Street! Sit down for a reflection into the year ahead on money talk."
+- A character's outburst in pidgin: "Where dis my money go?" (replaced "Who ate my money?"). Answer them with warmth and a title: "Nobody took your money, Oga Bayo."
+- Tease the viewer at the sign-up ask: "Oya, you have joined habi? Ok, let's go."
+- Small nudges at the end of a line: "Watch out for it.", "you can join free, today!"
+
+## Drama dialogue (26 Dec 2026, "Dead Woman's Shares" episodes 1 to 5)
+Yinka changed two lines and kept everything else, so these are early signals, mainly for characters in a story:
+- Finish the thought, even in a tense moment: "People go to prison." became "People can go to prison for this."
+- State consequences accurately: "can go", not "go".
+- Join two short lines with a linking word: "they said it was a sure thing. Where dis my money go?" became "they said it was a sure thing, but where has my money gone?"
+- An upset character speaks plain, full English. Pidgin outbursts ("Where dis my money go?") still suit the host's own videos, where Yinka wrote that line on 25 Dec.
+- Short opening hooks and one-line cliffhangers were kept as written, so they can stay short.
+
 ## Names in examples
 - Use everyday, neutral names that travel across Nigeria and the diaspora: Mama Joy, Uncle Peter, Judith, Bayo. Avoid stacking names from one ethnic group.
 
