@@ -1,17 +1,17 @@
 # Research note: NGX investing outlook 2027 (2027-01-01)
 **Mode:** Research note
 **Subject:** NGX outlook for 2027 (whole market, economy, elections, sectors)
-**Data as of:** DRAFT on 24/12/2026 closes. ALL market figures to be replaced with 31/12/2026 closes before approval
+**Data as of:** 31/12/2026 official closes
 **Slug / link:** https://moloneystreetre.com/blog/ngx-investing-outlook-2027/
 **Source figures (internal only, never published):**
-- All-Share Index 233,915.52 (24/12/2026, +3.12% on the day, +3.59% on the week); 226,831.47 (23/12/2026); 155,613.03 (31/12/2025); record close 254,762.81 (04/11/2026); market value ₦227.20T: NGX market data, 24/12/2026
-- Worked out by us from those closes: +50.3% this year; -8.2% from the record; -4.7% in December
+- All-Share Index 237,048.03 (31/12/2026, +0.57% on the day); 245,496.06 (30/11/2026); 233,915.52 (24/12/2026, +3.12% on the day); 155,613.03 (31/12/2025); record close 254,762.81 (04/11/2026); market value ₦230.24T: NGX market data, 31/12/2026
+- Worked out by us from those closes: +52.3% this year; -7.0% from the record; -3.4% in December
 - Yearly moves: 2011 -16.3%, 2015 -17.4%, 2019 -14.6%, 2023 +45.9%, 2024 +37.7%, 2025 +51.2%: NGX market data
 - 2023 vote (25/02/2023): 54,949.21 (24/02/2023); 52,821.60 (25/05/2023, -3.9%); 65,558.91 (25/08/2023, +19.3%); 74,773.77 (29/12/2023, +36.1%): NGX market data; percentages worked out by us
-- Sector indices, 31/12/2025 to 24/12/2026: Oil & Gas +105.5%, Industrial Goods +98.3%, Banking +48.2%, Consumer Goods -1.2%, Insurance -12.4%: NGX market data; percentages worked out by us
-- Breadth: 115 shares with comparable prices on both dates (funds, dormant names and two share reconstructions left out): 70 up, 45 down; median +11.8%; 33 beat the index: MSRe data, 24/12/2026
-- Dangote Refinery ₦71.51T of ₦227.20T = 31.5%: MSRe data, 24/12/2026
-- P/E: Zenith 4.7, GTCO 5.4, MTN Nigeria 10.2, Dangote Cement 14.4, Nigerian Breweries 16.9, BUA Foods 24.3: MSRe data, 24/12/2026 (24/12 closing prices)
+- Sector indices, 31/12/2025 to 31/12/2026: Oil & Gas +108.9%, Industrial Goods +105.5%, Banking +53.5%, Consumer Goods +0.4%, Insurance -5.5%: NGX market data; percentages worked out by us
+- Breadth: 115 shares with comparable prices on both dates (funds, dormant names and two share reconstructions left out): 73 up, 42 down; median +14.2%; 34 beat the index: MSRe data, 31/12/2026
+- Dangote Refinery ₦70.29T of ₦230.24T = 30.5%: MSRe data, 31/12/2026
+- P/E: Zenith 4.8, GTCO 5.4, MTN Nigeria 10.7, Dangote Cement 14.4, Nigerian Breweries 17.4, BUA Foods 24.3: MSRe data, 31/12/2026 (31/12 closing prices)
 - Dangote Refinery interim dividend ₦16, qualification 15/01/2027, payment 29/01/2027, subject to approval: NGX market data
 - Domestic investors 90.4% of trading and foreign 9.6%, Jan-Nov 2026: NGX market data
 - Nine-month 2026 results: five largest banks' combined profit about ₦2.91T, +0.4%; three cement makers about ₦1.7T, +38%; MTN Nigeria ₦1.17T, +55%: NGX market data (company filings)
@@ -21,32 +21,32 @@
 1. **Facts that don't come from the NGX.** Inflation 13.92% (Nov), Central Bank rate 23% and its 22-23 Feb meeting, one-year Treasury bill rate 17.72%, naira about ₦1,400/$, oil near $90, the 2027 budget and tax proposals (presented 29 Dec, checked against the published speech), pension fund share limits, the tax rule and the election dates. They're stated plainly with no outlet named. An outlook can't do without them.
 2. **The budget section is new.** It covers the 29 December proposals. They still need lawmakers' approval, and the note says so.
 3. **Tax is described in general terms** and points readers to an adviser. The current exemption limits aren't quoted because they may change.
-4. **Closing figures:** 31 December official closes [to be filled on 31/12].
+4. **Closing figures:** every market figure uses the official 31 December closes. The Christmas Eve jump of 3.1% is the 24 December move.
 5. **No index target.** Other outlooks give one. We don't, so the note gives three paths and what each would look like.
 
 ## Note
 
-# NGX outlook 2027: after a 50% year, what comes next?
+# NGX outlook 2027: after a 52% year, what comes next?
 **The MoloneyStreetRe · Street Research · 1 Jan 2027**
 
 ### Key Takeaways
-- The NGX All-Share Index rose 50.3% in 2026, its fourth year running with gains above 35%. But the typical share gained only 11.8%, so the headline hides a very mixed market.
+- The NGX All-Share Index rose 52.3% in 2026, its fourth year running with gains above 35%. But the typical share gained only 14.2%, so the headline hides a very mixed market.
 - The year opens with an election on 16 January. The index fell in three of the last four election years and jumped in the fourth.
 - Three things look set to shape 2027: the vote, interest rates, and whether company profits can catch up with share prices. A new tax proposal for long-term investors is worth watching too.
 
 ### Where we start from
-The index closed the year at 233,915.52, against 155,613.03 at the end of 2025. That is still 8.2% below its record of 4 November, and December was bumpy: the index fell 4.7% over the month, even with a 3.1% jump on Christmas Eve.
+The index closed the year at 237,048.03, against 155,613.03 at the end of 2025. That is still 7.0% below its record of 4 November, and December was bumpy: the index fell 3.4% over the month, even with a 3.1% jump on Christmas Eve.
 
 This follows gains of 45.9% in 2023, 37.7% in 2024 and 51.2% in 2025. Four big years in a row is wonderful for anyone already in. It also means a lot of good news is already in the price.
 
 ### The numbers, in plain words
-**1. The index had a better year than most shares.** We compared 115 shares over 2026. 70 rose and 45 fell. The one in the middle gained 11.8%, and only 33 beat the index. If your portfolio didn't make 50%, you're in good company.
+**1. The index had a better year than most shares.** We compared 115 shares over 2026. 73 rose and 42 fell. The one in the middle gained 14.2%, and only 34 beat the index. If your portfolio didn't make 52%, you're in good company.
 
 **2. A few giants did the heavy lifting.** Dangote Refinery alone is about 31% of the whole market's value. When it sneezes, the index reaches for a tissue.
 
-**3. Sectors went separate ways.** Oil and gas shares rose 105.5% and industrial goods 98.3%. Banks gained 48.2%. Consumer goods slipped 1.2% and insurance fell 12.4%.
+**3. Sectors went separate ways.** Oil and gas shares rose 108.9% and industrial goods 105.5%. Banks gained 53.5%. Consumer goods went almost nowhere, up 0.4%, and insurance fell 5.5%.
 
-**4. Price tags differ too.** Price to Earnings (P/E) tells you how many naira you pay for ₦1 of yearly profit. Zenith Bank trades at 4.7 times and GTCO at 5.4. MTN Nigeria is at 10.2, Dangote Cement 14.4, Nigerian Breweries 16.9 and BUA Foods 24.3. A low number isn't automatically a bargain. It can mean investors expect profits to fall.
+**4. Price tags differ too.** Price to Earnings (P/E) tells you how many naira you pay for ₦1 of yearly profit. Zenith Bank trades at 4.8 times and GTCO at 5.4. MTN Nigeria is at 10.7, Dangote Cement 14.4, Nigerian Breweries 17.4 and BUA Foods 24.3. A low number isn't automatically a bargain. It can mean investors expect profits to fall.
 
 **5. Nigerians are running this market.** Local investors did about 90% of the trading from January to November. That makes the market less exposed to foreign money leaving, but more exposed to a change of mood at home.
 
@@ -123,9 +123,9 @@ Full data and nightly scores at moloneystreetre.com.
 ## Teasers
 
 ### Instagram / Facebook
-The NGX rose 50% in 2026. The typical share? Under 12%. 👀
+The NGX rose 52% in 2026. The typical share? About 14%. 👀
 
-We compared 115 shares, and only 33 beat the index. A few giants did the heavy lifting.
+We compared 115 shares, and only 34 beat the index. A few giants did the heavy lifting.
 
 Now 2027 opens with an election on 16 January, and a proposed tax break for long-term investors. The index fell in three of the last four election years, and jumped 46% in the fourth.
 
@@ -134,11 +134,11 @@ What could shape your year, sector by sector, with the risks: moloneystreetre.co
 Research and education, not personal advice. Past performance is not a reliable guide to future results.
 
 ### LinkedIn
-The NGX All-Share Index rose 50.3% in 2026. The median share gained 11.8%.
+The NGX All-Share Index rose 52.3% in 2026. The median share gained 14.2%.
 
 That gap is the starting point for our 2027 outlook:
 
-• Of 115 shares we compared, 70 rose, 45 fell and only 33 beat the index. Dangote Refinery alone is about 31% of market value.
+• Of 115 shares we compared, 73 rose, 42 fell and only 34 beat the index. Dangote Refinery alone is about 31% of market value.
 • The index fell in the election years 2011, 2015 and 2019, by 15% to 17%, then rose 45.9% in 2023. Four elections is a small sample, but it shows how wide the range is.
 • The Central Bank's rate is down to 23%, yet a one-year Treasury bill still pays 17.72%. Shares have competition.
 • The 2027 budget proposes a gains tax exemption for shares held at least a year. It isn't law yet.
@@ -153,17 +153,17 @@ Research and education, not personal advice. Past performance is not a reliable 
 #NGX #NigerianStocks #Outlook2027 #MSReAnalytics #Investing
 
 ### X
-NGX in 2026: index +50.3%, typical share +11.8%. Only 33 of 115 beat the index. Next up: an election on 16 Jan. Our 2027 outlook 👇
+NGX in 2026: index +52.3%, typical share +14.2%. Only 34 of 115 beat the index. Next up: an election on 16 Jan. Our 2027 outlook 👇
 moloneystreetre.com/blog/ngx-investing-outlook-2027/
 Research and education, not personal advice.
 
 ### WhatsApp Channel
-🔭 NGX outlook 2027: after a 50% year, what comes next?
+🔭 NGX outlook 2027: after a 52% year, what comes next?
 The election record, interest rates, each sector's main risk and the dates for your diary.
 Read it free: moloneystreetre.com/blog/ngx-investing-outlook-2027/
 Research and education, not personal advice. Past performance is not a reliable guide to future results.
 
 ### Card text (optional)
 STREET RESEARCH
-NGX outlook 2027: after a 50% year, what comes next?
-The index rose 50.3% in 2026, but the typical share gained 11.8%. An election, interest rates and company profits will shape 2027. We set out three possible paths and the risks in each.
+NGX outlook 2027: after a 52% year, what comes next?
+The index rose 52.3% in 2026, but the typical share gained 14.2%. An election, interest rates and company profits will shape 2027. We set out three possible paths and the risks in each.

@@ -1,34 +1,34 @@
 ---
-title: "NGX outlook 2027: after a 50% year, what comes next?"
-description: "The NGX is up 50% in 2026, but the typical share gained 11.8%. What the election, interest rates and company profits could mean for 2027, risks included."
-date: 2026-12-25
-slug: ngx-outlook-2027-after-a-50-year-what-comes-next
+title: "NGX outlook 2027: after a 52% year, what comes next?"
+description: "The NGX rose 52.3% in 2026 but the typical share gained 14.2%. The election, interest rates, sector risks and dates to watch in 2027."
+date: 2027-01-01
+slug: ngx-outlook-2027-after-a-52-year-what-comes-next
 author: The MoloneyStreetRe
 tags: [NGX, NigerianStocks, Outlook2027, MSReAnalytics, Investing]
 ---
 
-# NGX outlook 2027: after a 50% year, what comes next?
+# NGX outlook 2027: after a 52% year, what comes next?
 
-*25 Dec 2026*
+*1 Jan 2027*
 
 ### Key Takeaways
-- The NGX All-Share Index is up 50.3% in 2026, its fourth year running with gains above 35%. But the typical share rose only 11.8%, so the headline hides a very mixed market.
-- 2027 opens with an election on 16 January. The index fell in three of the last four election years and jumped in the fourth.
-- Three things look set to shape the year: the vote, interest rates, and whether company profits can catch up with share prices.
+- The NGX All-Share Index rose 52.3% in 2026, its fourth year running with gains above 35%. But the typical share gained only 14.2%, so the headline hides a very mixed market.
+- The year opens with an election on 16 January. The index fell in three of the last four election years and jumped in the fourth.
+- Three things look set to shape 2027: the vote, interest rates, and whether company profits can catch up with share prices. A new tax proposal for long-term investors is worth watching too.
 
 ### Where we start from
-The index closed at 233,915.52 on 24 December, against 155,613.03 at the end of 2025. It is still 8.2% below its record of 4 November, and December has been bumpy: down 4.7% so far, even after a 3.1% jump on Christmas Eve.
+The index closed the year at 237,048.03, against 155,613.03 at the end of 2025. That is still 7.0% below its record of 4 November, and December was bumpy: the index fell 3.4% over the month, even with a 3.1% jump on Christmas Eve.
 
 This follows gains of 45.9% in 2023, 37.7% in 2024 and 51.2% in 2025. Four big years in a row is wonderful for anyone already in. It also means a lot of good news is already in the price.
 
 ### The numbers, in plain words
-**1. The index had a better year than most shares.** We compared 115 shares over the year. 70 rose and 45 fell. The one in the middle gained 11.8%, and only 33 beat the index. If your portfolio didn't make 50%, you're in good company.
+**1. The index had a better year than most shares.** We compared 115 shares over 2026. 73 rose and 42 fell. The one in the middle gained 14.2%, and only 34 beat the index. If your portfolio didn't make 52%, you're in good company.
 
 **2. A few giants did the heavy lifting.** Dangote Refinery alone is about 31% of the whole market's value. When it sneezes, the index reaches for a tissue.
 
-**3. Sectors went separate ways.** Oil and gas shares rose 105.5% and industrial goods 98.3%. Banks gained 48.2%. Consumer goods slipped 1.2% and insurance fell 12.4%.
+**3. Sectors went separate ways.** Oil and gas shares rose 108.9% and industrial goods 105.5%. Banks gained 53.5%. Consumer goods went almost nowhere, up 0.4%, and insurance fell 5.5%.
 
-**4. Price tags differ too.** Price to Earnings (P/E) tells you how many naira you pay for ₦1 of yearly profit. Zenith Bank trades at 4.7 times and GTCO at 5.4. MTN Nigeria is at 10.2, Dangote Cement 14.4, Nigerian Breweries 16.9 and BUA Foods 24.3. A low number isn't automatically a bargain. It can mean investors expect profits to fall.
+**4. Price tags differ too.** Price to Earnings (P/E) tells you how many naira you pay for ₦1 of yearly profit. Zenith Bank trades at 4.8 times and GTCO at 5.4. MTN Nigeria is at 10.7, Dangote Cement 14.4, Nigerian Breweries 17.4 and BUA Foods 24.3. A low number isn't automatically a bargain. It can mean investors expect profits to fall.
 
 **5. Nigerians are running this market.** Local investors did about 90% of the trading from January to November. That makes the market less exposed to foreign money leaving, but more exposed to a change of mood at home.
 
@@ -45,11 +45,23 @@ Nigerians choose a president on 16 January and governors on 6 February. Here is 
 Four elections is a tiny sample, and each year had its own story, oil prices included. Treat it as a reminder that election years can swing hard, not as a pattern to trade.
 
 ### Three forces to watch in 2027
-**Interest rates.** The Central Bank's rate is 23%, down from 27% at the start of the year, and inflation was 13.92% in November. Lower rates usually help shares: companies borrow more cheaply and savers look for better returns. Risk: inflation picked up month on month in November, so cuts could come slowly. A one-year Treasury bill still pays 17.72%, which is serious competition for shares.
+**Interest rates.** The Central Bank's rate is 23%, down from 27% at the start of 2026, and inflation was 13.92% in November. Lower rates usually help shares: companies borrow more cheaply and savers look for better returns. Risk: inflation picked up month on month in November, so cuts could come slowly. A one-year Treasury bill still pays 17.72%, which is serious competition for shares.
 
-**Pension money.** Since February, pension funds have been allowed to hold more of their money in shares. That has supported demand. Risk: they can wait on the sidelines around an election, and higher limits are permission, not a promise to buy.
+**Pension money.** Since February 2026, pension funds have been allowed to hold more of their money in shares. That has supported demand. Risk: they can wait on the sidelines around an election, and higher limits are permission, not a promise to buy.
 
 **The naira and oil.** The naira is near ₦1,400 to the dollar, slightly stronger than a year ago. Oil is around $90 a barrel. Risk: many forecasters expect cheaper oil in 2027, which would squeeze government income, the currency and oil company profits.
+
+### What the 2027 budget says
+The President presented a ₦69.38 trillion budget on 29 December. It assumes oil at $74 a barrel, output of 1.9 million barrels a day, ₦1,320 to the dollar, average inflation of 12.64% and growth of 4.81%.
+
+Planning for oil well below today's price leaves some cushion. Risk: the output and currency assumptions are more hopeful than where things stand now, and the planned gap between spending and income is ₦28.35 trillion. Filling it means borrowing, and heavy borrowing can keep interest rates high.
+
+Two tax proposals matter to shareholders:
+
+- **Gains tax:** investors who hold listed shares for at least a year could be exempt from tax on their gains, under set conditions.
+- **Company tax:** down from 30% to 25% for listed companies with at least 20% of their shares in public hands.
+
+These are proposals, not law. Lawmakers can change, delay or drop them.
 
 ### Sector by sector
 **Banks.** The big capital-raising is done. Risk: the five largest banks' combined profit barely grew in the first nine months (+0.4%), and falling rates can shrink what they earn on loans. Dividends are not equal either, as some banks remain restricted.
@@ -70,17 +82,17 @@ These are paths to think with, not forecasts.
 - **A rough patch.** A disputed result, a sharp oil fall or a weaker naira. The biggest gainers of 2026 could fall furthest.
 
 ### Dates for your diary
-- **29 Dec 2026:** the federal budget for 2027 is due to be presented
 - **15 Jan:** qualification date for Dangote Refinery's proposed ₦16 interim dividend, with payment on 29 Jan if approved
 - **16 Jan and 6 Feb:** elections
 - **22-23 Feb:** first Central Bank rate meeting of the year
-- **March to May:** most full-year results and dividend announcements
+- **January into the spring:** full-year results and dividend announcements, with many of the big ones from March
+- **No date yet:** the lawmakers' vote on the budget and tax proposals
 
 ### Questions worth asking yourself
-- How much of my money sits in one company or one sector after this year's gains?
+- How much of my money sits in one company or one sector after 2026's gains?
 - Could I leave this money alone if the market fell 15%, as in past election years?
 - Do I know why I own each share, beyond "it went up"?
-- Have I checked the tax rules? Since January 2026, larger gains on shares can be taxed, so a tax adviser is worth a call.
+- Have I checked the tax rules? Larger gains on shares have been taxable since January 2026, and the new proposal isn't law yet. A tax adviser is worth a call.
 
 ### Check it yourself
 1. The **home page** of moloneystreetre.com shows the index and how many shares rose or fell.
