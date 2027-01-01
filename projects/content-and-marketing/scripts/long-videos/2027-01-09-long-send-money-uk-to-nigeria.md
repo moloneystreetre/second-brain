@@ -1,4 +1,4 @@
-### 2027-01-09 (Sat, proposed) · Sending money from the UK to Nigeria to invest: the hidden fee in "zero fee"
+### 2027-01-09 (Sat) · Sending money from the UK to Nigeria to invest: the hidden fee in "zero fee"
 Series: The MoloneyStreetRe (weekend long) | Level: Freshman | Length: about 8:00 at the pace of our last long videos (1,093 spoken words)
 Voice: Yinka's cloned voice ("My Voice" in vidIQ). Never a generic AI voice. In the text sent for voicing, write the website as "Moloney Street R-E dot com".
 Source idea: a vidIQ suggestion Yinka shared on 1 Jan 2027, with Yinka's five-part structure. Follows our 12 Dec video (how to invest from the UK: BVN, broker, accounts, tax) and the blog guide. Those cover the whole road; this one covers only what it costs to move the money. Judith is the same invented person as in the guide.
@@ -19,7 +19,7 @@ Nobody steal your money, Auntie Joy told her. It was hiding in the exchange rate
 
 **CHAPTER 2 · JOIN US FIRST (early ask) (0:50-1:10)**
 
-Before we start: Premium on moloneystreetre.com is free while we build our community. The link is in the description. Join now, I will wait for you... Oya, you have joined habi? Help us reach 1,000 subscribers on our site before the end of this month. Thank you in advance.
+Before we start: Premium on moloneystreetre.com is free while we build our community. The link is in the description. Join now, I will wait for you... Oya, you have joined habi? Help us reach 1,000 subscribers on our site by the end of March. Thank you in advance.
 
 **CHAPTER 3 · STEP ONE: WHERE SHOULD THE MONEY LAND? (1:10-2:50)**
 
