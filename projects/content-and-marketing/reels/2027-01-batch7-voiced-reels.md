@@ -115,3 +115,4 @@ Research and education, not personal advice.
 - Cost: 493 vidIQ credits (voice 140, pictures 348, listening check 5).
 - The voice says "Moloney Street R-E dot com" in every reel; captions show moloneystreetre.com.
 - WhatsApp, Threads and X are posted by hand.
+- Thumbnails: five vertical covers in `thumbnails/`, made with `tools/reel_thumbnail.py` from the reels' own pictures (no credits), in the look of our live Shorts.
