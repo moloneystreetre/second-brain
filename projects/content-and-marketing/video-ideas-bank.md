@@ -45,3 +45,8 @@ Formats: **V** = needs voice or talking head · **T** = works text/card-led or c
 | 35 | Cheap or overvalued? How to tell if a share price is fair (inbox TX98OohJiaU, 44x) | Weekend long / Junior | V | Follows the P/E reel; keeps the 13 Dec promise | Used: long 2027-01-02-long-cheap-or-overvalued
 | 36 | Dividend season 2027: the four dates, the 10% tax and the dividend trap (long version of #8) | Weekend long / Freshman | V | Timed for full-year results season | Used: long 2027-01-03-long-dividend-season
 | 37 | Sending money from the UK to Nigeria to invest: the hidden fee in "zero fee", weekly vs monthly, 5 checks (vidIQ suggestion from Yinka, 1 Jan 2027) | Weekend long / Freshman | V | Follow-up to the 12 Dec UK video and the blog guide | Used: long 2027-01-09-long-send-money-uk-to-nigeria
+| 38 | Dangote Refinery's first dividend: will it find you? (dates, 10% tax, e-dividend mandate) | Trending / Freshman | V | Register date 15 Jan 2027; points to the free guide | Used: voiced batch 7 (2027-01-11)
+| 39 | Is that really the big man in the video? 3 checks for AI-made investment videos | Trending / Freshman | V | SEC Nigeria warnings, Sept 2025 and Dec 2026 | Used: voiced batch 7 (2027-01-12)
+| 40 | No tax on your share profits? Not so fast! (2027 budget proposal vs today's rule) | Trending / Junior | V | 29 Dec 2026 budget speech; re-check the Finance Bill before airing | Used: voiced batch 7 (2027-01-13)
+| 41 | Rumour Test: "Sell everything before the election" | Thu Rumour Test | V | Presidential election 16 Jan 2027 | Used: voiced batch 7 (2027-01-14)
+| 42 | The Central Bank's 23%: what has it got to do with your shares? | Trending / Freshman | V | Next rate meeting 22-23 Feb 2027 | Used: voiced batch 7 (2027-01-15)
