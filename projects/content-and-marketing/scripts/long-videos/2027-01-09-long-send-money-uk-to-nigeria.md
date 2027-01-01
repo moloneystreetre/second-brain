@@ -1,5 +1,5 @@
 ### 2027-01-09 (Sat, proposed) · Sending money from the UK to Nigeria to invest: the hidden fee in "zero fee"
-Series: The MoloneyStreetRe (weekend long) | Level: Freshman | Length: about 7:55 at the pace of our last long videos (1,072 spoken words)
+Series: The MoloneyStreetRe (weekend long) | Level: Freshman | Length: about 7:55 at the pace of our last long videos (1,071 spoken words)
 Voice: Yinka's cloned voice ("My Voice" in vidIQ). Never a generic AI voice. In the text sent for voicing, write the website as "Moloney Street R-E dot com".
 Source idea: a vidIQ suggestion Yinka shared on 1 Jan 2027, with Yinka's five-part structure. Follows our 12 Dec video (how to invest from the UK: BVN, broker, accounts, tax) and the blog guide. Those cover the whole road; this one covers only what it costs to move the money. Judith is the same invented person as in the guide.
 Post: YouTube + LinkedIn + Facebook, Sat 9 Jan 11:00 London (12:00 Lagos). 60s teaser for IG, TikTok, YouTube Shorts at 11:15. (Sun 10 Jan 11:00 is already taken by the drama full film.)
