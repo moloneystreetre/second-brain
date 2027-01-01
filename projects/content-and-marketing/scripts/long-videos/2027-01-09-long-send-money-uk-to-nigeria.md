@@ -1,5 +1,5 @@
 ### 2027-01-09 (Sat, proposed) · Sending money from the UK to Nigeria to invest: the hidden fee in "zero fee"
-Series: The MoloneyStreetRe (weekend long) | Level: Freshman | Length: about 7:55 at the pace of our last long videos (1,071 spoken words)
+Series: The MoloneyStreetRe (weekend long) | Level: Freshman | Length: about 8:00 at the pace of our last long videos (1,093 spoken words)
 Voice: Yinka's cloned voice ("My Voice" in vidIQ). Never a generic AI voice. In the text sent for voicing, write the website as "Moloney Street R-E dot com".
 Source idea: a vidIQ suggestion Yinka shared on 1 Jan 2027, with Yinka's five-part structure. Follows our 12 Dec video (how to invest from the UK: BVN, broker, accounts, tax) and the blog guide. Those cover the whole road; this one covers only what it costs to move the money. Judith is the same invented person as in the guide.
 Post: YouTube + LinkedIn + Facebook, Sat 9 Jan 11:00 London (12:00 Lagos). 60s teaser for IG, TikTok, YouTube Shorts at 11:15. (Sun 10 Jan 11:00 is already taken by the drama full film.)
@@ -9,51 +9,51 @@ Format: long-video "steez" format (visuals change every 2-4 s, kinetic text, who
 
 **CHAPTER 1 · HOOK (0:00-0:50)**
 
-Come sit down a minute for a quick money talk.
+Omo, let's talk about this gist sharp, sharp.
 
-Judith lives in Manchester. Last month, she sent 500 pounds home to buy her first Nigerian shares. The app said, "Zero fee!" Then the money landed, and it was 27,000 Naira short of what she had worked out.
+You see, Judith lives in Manchester. So, last month, she sent 500 pounds home to buy her first Nigerian shares. The app said, "Zero fee!" When the money landed, it was 27,000 Naira short of what she had worked out.
 
-She had not bought even one share yet. So, where dis my money go?
+She never buy one share yet o, and the money don dey decrease small, small.
 
-Nobody stole it, Auntie Judith. It was hiding in the exchange rate. By the end of this video, you will know how to find it before you press send, when to send small and when to send big, and how to stop your money getting stuck on the road.
+Nobody steal your money, Auntie Joy told her. It was hiding in the exchange rate. By the end of this video, you will know how to find it before you press send, when to send small and when to send big, and how to stop your money getting stuck on the road.
 
-**CHAPTER 2 · JOIN US FIRST (early ask) (0:50-1:05)**
+**CHAPTER 2 · JOIN US FIRST (early ask) (0:50-1:10)**
 
-Before we start: Premium on moloneystreetre.com is free while we build our community. The link is in the description. Join now, I will wait for you... Oya, you have joined habi? Ok, let's go.
+Before we start: Premium on moloneystreetre.com is free while we build our community. The link is in the description. Join now, I will wait for you... Oya, you have joined habi? Help us reach 1,000 subscribers on our site before the end of this month. Thank you in advance.
 
-**CHAPTER 3 · STEP ONE: WHERE SHOULD THE MONEY LAND? (1:05-2:45)**
+**CHAPTER 3 · STEP ONE: WHERE SHOULD THE MONEY LAND? (1:10-2:50)**
 
 Step one. Before you choose any app, ask your broker one question: "Which account should my money come from, and where should it land?"
 
 You will hear two words. A Naira account holds Naira. A domiciliary account holds foreign money, like pounds or dollars, in a Nigerian bank.
 
-Now, many people will tell you, "Just use your dom account." Not so fast! Shares on the Nigerian Exchange, the NGX, are bought in Naira, so your pounds must be changed at some point. And the Central Bank's 2026 rulebook does not let you use an ordinary domiciliary account for this kind of investment. If you are a Nigerian living abroad, the account built for it is the Non-Resident Nigerian Investment Account.
+Now, many people will tell you, "Just use your dom account." Not so fast, bro! Shares on the Nigerian Exchange, the NGX, are bought in Naira, so your pounds must be changed at some point. And the Central Bank's 2026 rulebook does not let you use an ordinary domiciliary account for this kind of investment. If you are a Nigerian living abroad, the account built for it is the Non-Resident Nigerian Investment Account.
 
 One more change. Since May 2026, money transfer companies must pay out in Naira. So if you use an app, the app's rate is the rate you get. If you send pounds through your bank into the investment account, the Nigerian bank's rate is the one to check. Ask your bank which route it accepts, and what proof you will get.
 
 Then, the reference. That's the small code your broker gives you, so they know the money is yours. Miss one digit, and your money can sit there with no name on it. So copy it and paste it. Don't type it from memory.
 
-**CHAPTER 4 · STEP TWO: FIND THE HIDDEN FEE (2:45-4:25)**
+**CHAPTER 4 · STEP TWO: FIND THE HIDDEN FEE (2:50-4:30)**
 
-Step two. Now let's look closely at Judith's 500 pounds. The numbers are invented, to show you the sums.
+Step two. Ok, let's take a closer look at Judith's 500 pounds. The numbers are invented, to show you the sums.
 
 Say the market rate that day is 1,800 Naira to one pound. That's the middle rate, before anybody adds their own profit. So 500 pounds should be 900,000 Naira.
 
-App number one shouts, "Zero fee!" But it gives you 1,746 Naira to the pound. Judith receives 873,000 Naira. That's 27,000 Naira gone. About 15 pounds.
+App number one shouts, "Zero fee!" But it gives you 1,746 Naira to the pound. Judith will receive 873,000 Naira. That's 27,000 Naira gone. About 15 pounds.
 
 App number two says, "We charge 3 pounds." And it gives you the full 1,800. So 497 pounds is changed, and Judith receives 894,600 Naira.
 
-You see it? The one with the fee put 21,600 Naira more in her account. The gap between the market rate and the rate you are given is called the spread. That's the hidden fee. Even the UK regulator, the FCA, says it's poor practice for a firm to call a transfer zero cost when it is taking its money from the rate.
+You see it? The one with the fee puts 21,600 Naira more in her account. The gap between the market rate and the rate you are given is called the spread. That's the hidden fee. Even the UK regulator, the FCA, says it's poor practice for a firm to call a transfer zero cost when it is taking its money from the rate.
 
 But, sharp guy, don't run and say "fees good, zero fee bad". Send only 50 pounds, and the story turns. App one gives you 87,300 Naira. App two takes its 3 pounds first, and gives you 84,600. Now zero fee wins!
 
 So put the same amount into both apps, at the same time, and ask one thing: how much Naira will land? The bigger number wins.
 
-**CHAPTER 5 · MID-ROLL CARD (5 seconds) (4:25-4:35)**
+**CHAPTER 5 · MID-ROLL CARD (5 seconds) (4:30-4:40)**
 
 And when the money lands, know what you're buying. Every NGX company has its own page on moloneystreetre.com. Join free, today!
 
-**CHAPTER 6 · STEP THREE: SEND SMALL, OR SEND BIG? (4:35-6:00)**
+**CHAPTER 6 · STEP THREE: SEND SMALL, OR SEND BIG? (4:40-6:05)**
 
 Step three. Should you send a little every week, or wait and send once a month?
 
@@ -67,7 +67,7 @@ Here's a simple way to decide. Divide the fee by the amount you are sending. 3 p
 
 But don't wait because you think you can guess where the Naira is going. It can rise or fall, and nobody can promise you which. And whatever you send should be money you can leave alone for years, after your bills and your emergency savings.
 
-**CHAPTER 7 · STEP FOUR: BEFORE YOU PRESS SEND (6:00-7:20)**
+**CHAPTER 7 · STEP FOUR: BEFORE YOU PRESS SEND (6:05-7:25)**
 
 Step four. Five quick checks.
 
@@ -83,13 +83,13 @@ Five. Keep every receipt: the transfer, the rate, and the broker's statement. On
 
 Those same papers help you with tax, in Nigeria and in the UK. Nigeria's tax rules changed in 2026, and we have a video on that. I'll leave it in the description. Tax rules change and depend on your situation, so check with a qualified professional.
 
-**CHAPTER 8 · JOIN FREE ON MOLONEYSTREETRE.COM (15 seconds) (7:20-7:40)**
+**CHAPTER 8 · JOIN FREE ON MOLONEYSTREETRE.COM (15 seconds) (7:25-7:45)**
 
 On moloneystreetre.com, we have a full guide to investing in the NGX from the UK, from your BVN to your first dividend. You'll also find scores and plain-English lessons on NGX companies. Join free today. We're looking forward to having you on.
 
-**SIGN-OFF (7:40-7:55)**
+**SIGN-OFF (7:45-8:00)**
 
-So, Auntie Judith, next time the app shouts "Zero fee!", smile, and ask it, "How much Naira will land?"
+So, Judith, next time the app shouts "Zero fee!", smile, and ask it, "How much Naira will land?"
 
 Know the stock before you buy the story. See you on Moloney Street.
 
@@ -161,7 +161,7 @@ POST CAPTIONS
   Full written guide to investing in the NGX from the UK: https://moloneystreetre.com/blog/invest-in-ngx-from-the-uk/?ref=youtube
   Our video on Nigeria's 2026 tax changes: https://youtu.be/mpcUZNK2TtE
   Rules and tax change and depend on your situation, so check with your bank, your broker and a qualified professional. Research and education, not personal advice.
-  Chapters: 0:00 Where did the money go? · 0:50 Join us · 1:05 Step 1: The right account · 2:45 Step 2: The hidden fee · 4:35 Step 3: Weekly or monthly? · 6:00 Step 4: Five checks · 7:20 Join free (estimates; use the real times after the build)
+  Chapters: 0:00 Where did the money go? · 0:50 Join us · 1:10 Step 1: The right account · 2:50 Step 2: The hidden fee · 4:40 Step 3: Weekly or monthly? · 6:05 Step 4: Five checks · 7:25 Join free (estimates; use the real times after the build)
 - First comment (pin by hand on YouTube): Have you ever sent money home and found it short? What did you check first? 👇 (No account details here, please.) Our free guide to the NGX from the UK: https://moloneystreetre.com/blog/invest-in-ngx-from-the-uk/?ref=youtube. Education, not advice.
 - LinkedIn / Facebook: "Zero fee" can still cost you. Judith sent £500 to Nigeria to buy shares, and ₦27,000 went missing inside the exchange rate. Here is how to spot the hidden cost, when a monthly transfer beats a weekly one, and five checks before you press send. Invented apps, illustrative numbers. Education, not advice.
   👉 Join free at www.moloneystreetre.com. Premium is free while we build our community.
