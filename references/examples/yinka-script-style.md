@@ -44,6 +44,14 @@ Learned from Yinka's own edits to the four long-video scripts on 27 Nov 2026 (dr
 - Tease the viewer at the sign-up ask: "Oya, you have joined habi? Ok, let's go."
 - Small nudges at the end of a line: "Watch out for it.", "you can join free, today!"
 
+## More from Yinka's edits (1 Jan 2027, UK-to-Nigeria money transfer script)
+- New opener: "Omo, let's talk about this gist sharp, sharp."
+- Gist-style lead-ins when telling the story: "You see, Judith lives in Manchester. So, last month, she sent..."
+- Stronger pidgin in the hook only: "She never buy one share yet o, and the money don dey decrease small, small." / "Nobody steal your money."
+- Let another character deliver the answer ("..., Auntie Joy told her.") instead of the host saying it. Give the two people different names.
+- Sign-up ask now names the goal and says thanks: "Help us reach 1,000 subscribers... Thank you in advance."
+- Asides and turns: "Not so fast, bro!", "Ok, let's take a closer look at...". The teaching parts stayed in plain English.
+
 ## Drama dialogue (26 Dec 2026, "Dead Woman's Shares" episodes 1 to 5)
 Yinka changed two lines and kept everything else, so these are early signals, mainly for characters in a story:
 - Finish the thought, even in a tense moment: "People go to prison." became "People can go to prison for this."
